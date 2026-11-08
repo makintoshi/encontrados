@@ -1,0 +1,40 @@
+@model IReadOnlyList<EuFuiEncontrado.Mvc.Media.MediaAssetViewModel>
+@{
+    ViewData["Title"] = "Biblioteca de mídias";
+}
+<main class="admin-page">
+    <header class="admin-page-header">
+        <div><p class="eyebrow">PAINEL ADMINISTRATIVO</p><h1>Biblioteca de mídias</h1><p>Consulte as imagens enviadas e reutilize seus endereços nos conteúdos do site.</p></div>
+    </header>
+    <partial name="_AdminNavigation" />
+    @if (ViewData["MediaError"] is string error) { <p class="media-library-error">@error</p> }
+    <div class="media-library-toolbar">
+        <span>@Model.Count imagem(ns) exibida(s) · limite de 200 mais recentes</span>
+        <a class="button button-blue" asp-controller="AdminArticles" asp-action="Index">Voltar ao painel</a>
+    </div>
+    @if (Model.Count == 0)
+    {
+        <div class="media-library-empty"><span>▧</span><h2>Nenhuma imagem encontrada</h2><p>Quando você enviar imagens pelos cadastros de artigos, temas ou perguntas, elas aparecerão aqui.</p></div>
+    }
+    else
+    {
+        <div class="media-library-grid">
+        @foreach (var asset in Model)
+        {
+            <article class="media-card">
+                <a href="@asset.Url" target="_blank" rel="noopener" class="media-card-image"><img src="@asset.Url" alt="@asset.Name" loading="lazy" /></a>
+                <div class="media-card-content">
+                    <strong title="@asset.Name">@System.IO.Path.GetFileName(asset.Name)</strong>
+                    <small>@asset.ContentType · @(asset.SizeBytes.HasValue ? $"{asset.SizeBytes.Value / 1024:N0} KB" : "tamanho indisponível")</small>
+                    <small>@(asset.Updated?.ToLocalTime().ToString("dd/MM/yyyy HH:mm") ?? "Data indisponível")</small>
+                    <div class="media-card-actions">
+                        <button type="button" class="admin-upload-button" data-copy-url="@asset.Url">Copiar URL</button>
+                        <a href="@asset.Url" target="_blank" rel="noopener">Abrir imagem</a>
+                    </div>
+                    <input class="media-url-field" readonly value="@asset.Url" aria-label="URL da imagem" />
+                </div>
+            </article>
+        }
+        </div>
+    }
+</main>

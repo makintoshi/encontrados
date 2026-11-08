@@ -1,0 +1,40 @@
+@{
+    var isAdminRequest = Context.Request.Path.StartsWithSegments("/admin", StringComparison.OrdinalIgnoreCase);
+}
+<!doctype html>
+<html lang="pt-BR">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Conheça Jesus. Descubra uma nova vida. Um espaço para encontrar respostas e conhecer o Evangelho." />
+    <title>@ViewData["Title"] - Eu Fui Encontrado</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+</head>
+<body data-analytics-event="@((ViewData["AnalyticsEventType"] as string) ?? "page_view")"
+      data-analytics-content-id="@((ViewData["AnalyticsContentId"] as string) ?? "")"
+      data-analytics-content-title="@((ViewData["AnalyticsContentTitle"] as string) ?? "")"
+      data-analytics-enabled="@(!isAdminRequest ? "true" : "false")">
+    @RenderBody()
+    @if (!isAdminRequest)
+    {
+        <section id="analytics-consent" class="analytics-consent" role="dialog"
+                 aria-labelledby="analytics-consent-title"
+                 aria-describedby="analytics-consent-description" hidden>
+            <div class="analytics-consent-copy">
+                <strong id="analytics-consent-title">Sua privacidade importa</strong>
+                <p id="analytics-consent-description">Podemos usar dados anônimos de navegação para entender quais conteúdos ajudam os visitantes e melhorar o site? A coleta é opcional. Não registramos nome, e-mail ou endereço IP.</p>
+                <a href="/privacidade" class="analytics-consent-link">Saiba mais sobre privacidade</a>
+            </div>
+            <div class="analytics-consent-actions">
+                <button type="button" id="analytics-reject" class="analytics-consent-secondary">Recusar</button>
+                <button type="button" id="analytics-accept" class="analytics-consent-primary">Aceitar</button>
+            </div>
+        </section>
+    }
+    <script src="~/js/site.js" asp-append-version="true"></script>
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>

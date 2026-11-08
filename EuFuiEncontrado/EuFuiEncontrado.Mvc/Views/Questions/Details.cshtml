@@ -1,0 +1,33 @@
+@model EuFuiEncontrado.Mvc.ViewModels.QuestionDetailsViewModel
+@{
+    ViewData["Title"] = Model.Question.Text;
+}
+<main class="listing-page">
+    <header class="listing-header">
+        <a class="text-link" asp-controller="Home" asp-action="Index">← Início</a>
+        <p class="eyebrow">UMA PERGUNTA, UM CAMINHO DE DESCOBERTA</p>
+        <h1>@Model.Question.Text</h1>
+        @if (!string.IsNullOrWhiteSpace(Model.Question.ShortDescription))
+        {
+            <p>@Model.Question.ShortDescription</p>
+        }
+    </header>
+    @if (Model.RecommendedArticles.Count == 0)
+    {
+        <p class="empty-state">Estamos preparando conteúdos para esta pergunta.</p>
+    }
+    else
+    {
+        <h2 class="results-heading">Conteúdos que podem ajudar você</h2>
+        <div class="article-cards">
+        @foreach (var article in Model.RecommendedArticles)
+        {
+            <a class="article-card" asp-controller="Articles" asp-action="Details" asp-route-slug="@article.Slug">
+                <h2>@article.Title</h2>
+                <p>@article.Summary</p>
+                <span class="card-link">Ler artigo →</span>
+            </a>
+        }
+        </div>
+    }
+</main>

@@ -1,0 +1,21 @@
+@model EuFuiEncontrado.Mvc.ViewModels.Admin.AdminLoginViewModel
+@{
+    ViewData["Title"] = "Acesso administrativo";
+}
+<main class="admin-login-page">
+    <form asp-controller="Admin" asp-action="Login" method="post" class="admin-login-card">
+        @Html.AntiForgeryToken()
+        <p class="eyebrow">EU FUI ENCONTRADO</p>
+        <h1>Acesso administrativo</h1>
+        <p>Entre para gerenciar os conteúdos do site.</p>
+        <div asp-validation-summary="ModelOnly" class="admin-validation"></div>
+        <label asp-for="Username">Usuário</label>
+        <input asp-for="Username" autocomplete="username" />
+        <span asp-validation-for="Username" class="admin-validation"></span>
+        <label asp-for="Password">Senha</label>
+        <input asp-for="Password" autocomplete="current-password" />
+        <span asp-validation-for="Password" class="admin-validation"></span>
+        <input asp-for="ReturnUrl" type="hidden" />
+        <button class="button button-blue" type="submit">Entrar <span>→</span></button>
+    </form>
+</main>

@@ -1,0 +1,55 @@
+@model EuFuiEncontrado.Mvc.ViewModels.Admin.ArticleEditViewModel
+@{
+    var isEdit = !string.IsNullOrWhiteSpace(Model.Id);
+    ViewData["Title"] = isEdit ? "Editar artigo" : "Novo artigo";
+}
+<main class="admin-page admin-edit-page">
+    <a class="text-link" asp-action="Index">← Voltar aos artigos</a>
+    <header class="admin-page-header"><div><p class="eyebrow">PAINEL ADMINISTRATIVO</p><h1>@ViewData["Title"]</h1><p>O conteúdo salvo permanece como rascunho até ser publicado.</p></div></header>
+    <form asp-action="@(isEdit ? "Edit" : "Create")" asp-route-id="@Model.Id" method="post" class="admin-form">
+        @Html.AntiForgeryToken()
+        <div asp-validation-summary="ModelOnly" class="admin-validation"></div>
+        <div class="admin-form-grid">
+            <div class="admin-field"><label asp-for="Title">Título</label><input asp-for="Title" /></div>
+            <div class="admin-field"><label asp-for="Slug">Slug (URL)</label><input asp-for="Slug" /><small>Ex.: quem-e-jesus-de-verdade</small></div>
+            <div class="admin-field full"><label asp-for="Summary">Resumo</label><textarea asp-for="Summary" rows="2"></textarea></div>
+            <div class="admin-field full"><label asp-for="Intro">Introdução</label><textarea asp-for="Intro" rows="3"></textarea></div>
+            <div class="admin-field full">
+                <label asp-for="Body">Conteúdo do artigo</label>
+                <div class="markdown-toolbar" role="toolbar" aria-label="Formatação do conteúdo">
+                    <button type="button" data-md-prefix="## " title="Subtítulo">H2</button>
+                    <button type="button" data-md-wrap="**" title="Negrito"><strong>B</strong></button>
+                    <button type="button" data-md-wrap="*" title="Itálico"><em>I</em></button>
+                    <button type="button" data-md-prefix="- " title="Lista">Lista</button>
+                    <button type="button" data-md-prefix="> " title="Citação">Citação</button>
+                    <button type="button" data-md-link title="Inserir link">Link</button>
+                    <button type="button" data-md-reference title="Referência bíblica">Referência</button>
+                    <button type="button" data-md-preview-toggle>Pré-visualizar</button>
+                </div>
+                <textarea asp-for="Body" rows="20" class="article-editor" data-markdown-editor></textarea>
+                <div class="markdown-preview article-body" data-markdown-preview hidden></div>
+                <small>Use Markdown para estruturar o texto. O conteúdo será convertido e sanitizado antes de ser exibido no site.</small>
+                <div class="media-upload">
+                    <input type="file" accept="image/jpeg,image/png,image/webp" data-media-file />
+                    <button type="button" class="admin-upload-button" data-media-upload data-target="Body">Enviar imagem para o artigo</button>
+                    <span data-media-status aria-live="polite">A imagem será inserida no ponto do cursor.</span>
+                </div>
+            </div>
+            <div class="admin-field"><label asp-for="CollectionId">Identificador da coleção</label><input asp-for="CollectionId" /></div>
+            <div class="admin-field"><label asp-for="CollectionOrder">Ordem na coleção</label><input asp-for="CollectionOrder" type="number" min="1" /></div>
+            <div class="admin-field full"><label asp-for="ReferenceTextsCsv">Referências bíblicas (separadas por vírgula)</label><input asp-for="ReferenceTextsCsv" /></div>
+            <div class="admin-field full"><label asp-for="CategoryIdsCsv">IDs das categorias (separados por vírgula)</label><input asp-for="CategoryIdsCsv" /></div>
+            <div class="admin-field full"><label asp-for="RelatedArticleIdsCsv">IDs dos artigos relacionados (separados por vírgula)</label><input asp-for="RelatedArticleIdsCsv" /></div>
+            <div class="admin-field full"><label asp-for="CoverImage">Imagem de capa</label><input asp-for="CoverImage" /><div class="media-upload"><input type="file" accept="image/jpeg,image/png,image/webp" data-media-file /><button type="button" class="admin-upload-button" data-media-upload data-target="CoverImage">Enviar imagem</button><span data-media-status aria-live="polite">JPG, PNG ou WebP · até 5 MB</span></div><img class="media-preview" data-media-preview alt="Prévia da imagem de capa" /></div>
+            <div class="admin-field"><label asp-for="SeoTitle">Título SEO</label><input asp-for="SeoTitle" /></div>
+            <div class="admin-field"><label asp-for="SeoDescription">Descrição SEO</label><textarea asp-for="SeoDescription" rows="2"></textarea></div>
+        </div>
+        <div class="admin-form-actions">
+            <button class="button button-blue" type="submit">Salvar rascunho <span>→</span></button>
+            @if (isEdit)
+            {
+                <a class="button button-outline-dark" asp-action="Preview" asp-route-id="@Model.Id" target="_blank" rel="noopener">Pré-visualizar</a>
+            }
+        </div>
+    </form>
+</main>

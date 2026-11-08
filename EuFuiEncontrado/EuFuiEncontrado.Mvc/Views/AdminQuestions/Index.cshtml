@@ -1,0 +1,11 @@
+@model IReadOnlyList<EuFuiEncontrado.Mvc.Models.Question>
+@{ ViewData["Title"] = "Gerenciar perguntas"; }
+<main class="admin-page">
+<header class="admin-page-header"><div><p class="eyebrow">PAINEL ADMINISTRATIVO</p><h1>Perguntas</h1><p>Cadastre perguntas e escolha os artigos recomendados para cada uma.</p></div><a class="button button-blue" asp-action="Create">Nova pergunta ＋</a></header>
+<partial name="_AdminNavigation" />
+<div class="admin-table-wrap"><table class="admin-table"><thead><tr><th>Pergunta</th><th>Ordem</th><th>Artigos associados</th><th>Status</th><th>Ações</th></tr></thead><tbody>
+@foreach (var item in Model) { <tr><td><strong>@item.Text</strong><small>@item.Slug</small></td><td>@item.DisplayOrder</td><td>@(item.RecommendedArticleIds?.Count ?? 0)</td><td><span class="status-pill status-@item.Status">@item.Status</span></td><td class="admin-actions"><a asp-action="Edit" asp-route-id="@item.Id">Editar</a>
+@if(item.Status != "published"){<form asp-action="Publish" asp-route-id="@item.Id" method="post">@Html.AntiForgeryToken()<button>Publicar</button></form>}
+@if(item.Status != "archived"){<form asp-action="Archive" asp-route-id="@item.Id" method="post">@Html.AntiForgeryToken()<button>Arquivar</button></form>}</td></tr> }
+@if(Model.Count==0){<tr><td colspan="5" class="admin-empty">Nenhuma pergunta cadastrada.</td></tr>}
+</tbody></table></div></main>

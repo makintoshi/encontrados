@@ -1,0 +1,30 @@
+@model EuFuiEncontrado.Mvc.ViewModels.CategoryDetailsViewModel
+@{
+    ViewData["Title"] = Model.Category.Name;
+}
+<main class="listing-page">
+    <header class="listing-header">
+        <a class="text-link" asp-controller="Home" asp-action="Index">← Início</a>
+        <p class="eyebrow">EXPLORE POR TEMA</p>
+        <h1>@Model.Category.Name</h1>
+        <p>@Model.Category.Description</p>
+    </header>
+    @if (Model.Articles.Count == 0)
+    {
+        <p class="empty-state">Ainda não há artigos publicados neste tema.</p>
+    }
+    else
+    {
+        <div class="article-cards">
+        @foreach (var article in Model.Articles)
+        {
+            <a class="article-card" asp-controller="Articles" asp-action="Details" asp-route-slug="@article.Slug">
+                <span class="card-number">@article.CollectionOrder.ToString("00")</span>
+                <h2>@article.Title</h2>
+                <p>@article.Summary</p>
+                <span class="card-link">Ler artigo →</span>
+            </a>
+        }
+        </div>
+    }
+</main>

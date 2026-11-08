@@ -1,0 +1,22 @@
+@model EuFuiEncontrado.Mvc.Models.Article
+@{
+    ViewData["Title"] = Model.SeoTitle ?? Model.Title;
+}
+<main class="article-page">
+    <section class="article-header">
+        <a class="text-link" asp-controller="Home" asp-action="Index">← Voltar ao início</a>
+        <p class="eyebrow">CONHECENDO JESUS</p>
+        <h1>@Model.Title</h1>
+        @if (!string.IsNullOrWhiteSpace(Model.Intro))
+        {
+            <p class="article-intro">@Model.Intro</p>
+        }
+        @if (Model.ReferenceTexts.Count > 0)
+        {
+            <p class="article-references">@string.Join(" · ", Model.ReferenceTexts)</p>
+        }
+    </section>
+    <article class="article-body">
+        @Html.Raw(ViewData["BodyHtml"] as string ?? string.Empty)
+    </article>
+</main>

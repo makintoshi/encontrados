@@ -1,0 +1,78 @@
+{
+  "collectionId": "conhecendo-jesus",
+  "note": "Metadados iniciais. Body, summary e intro devem ser preenchidos a partir do PDF revisado; não foram inventados aqui.",
+  "articles": [
+    {
+      "id": "quem-e-jesus-de-verdade",
+      "slug": "quem-e-jesus-de-verdade",
+      "title": "Quem é Jesus de verdade?",
+      "collectionOrder": 1
+    },
+    {
+      "id": "jesus-era-apenas-um-homem",
+      "slug": "jesus-era-apenas-um-homem",
+      "title": "Jesus era apenas um homem?",
+      "collectionOrder": 2
+    },
+    {
+      "id": "por-que-jesus-veio-ao-mundo",
+      "slug": "por-que-jesus-veio-ao-mundo",
+      "title": "Por que Jesus veio ao mundo?",
+      "collectionOrder": 3
+    },
+    {
+      "id": "como-foi-a-vida-de-jesus",
+      "slug": "como-foi-a-vida-de-jesus",
+      "title": "Como foi a vida de Jesus?",
+      "collectionOrder": 4
+    },
+    {
+      "id": "o-que-jesus-ensinava",
+      "slug": "o-que-jesus-ensinava",
+      "title": "O que Jesus ensinava?",
+      "collectionOrder": 5
+    },
+    {
+      "id": "por-que-jesus-realizava-milagres",
+      "slug": "por-que-jesus-realizava-milagres",
+      "title": "Por que Jesus realizava milagres?",
+      "collectionOrder": 6
+    },
+    {
+      "id": "por-que-jesus-morreu",
+      "slug": "por-que-jesus-morreu",
+      "title": "Por que Jesus morreu?",
+      "collectionOrder": 7
+    },
+    {
+      "id": "jesus-morreu-pelos-nossos-pecados",
+      "slug": "jesus-morreu-pelos-nossos-pecados",
+      "title": "O que significa dizer que Jesus morreu pelos nossos pecados?",
+      "collectionOrder": 8
+    },
+    {
+      "id": "jesus-realmente-ressuscitou",
+      "slug": "jesus-realmente-ressuscitou",
+      "title": "Jesus realmente ressuscitou?",
+      "collectionOrder": 9
+    },
+    {
+      "id": "o-que-e-o-evangelho",
+      "slug": "o-que-e-o-evangelho",
+      "title": "O que é o Evangelho?",
+      "collectionOrder": 10
+    },
+    {
+      "id": "como-podemos-nos-aproximar-de-jesus",
+      "slug": "como-podemos-nos-aproximar-de-jesus",
+      "title": "Como podemos nos aproximar de Jesus?",
+      "collectionOrder": 11
+    },
+    {
+      "id": "o-que-significa-seguir-jesus",
+      "slug": "o-que-significa-seguir-jesus",
+      "title": "O que significa seguir Jesus?",
+      "collectionOrder": 12
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+@model IReadOnlyList<EuFuiEncontrado.Mvc.Models.Article>
+@{
+    ViewData["Title"] = "Conhecendo Jesus — 12 artigos";
+}
+<main class="listing-page">
+    <header class="listing-header">
+        <a class="text-link" asp-controller="Home" asp-action="Index">← Voltar ao início</a>
+        <p class="eyebrow">COLEÇÃO</p>
+        <h1>Conhecendo Jesus</h1>
+        <p>Uma jornada em 12 artigos para conhecer quem Jesus é, compreender o Evangelho e descobrir o que significa segui-lo.</p>
+    </header>
+
+    @if (Model.Count == 0)
+    {
+        <p class="empty-state">Ainda não há artigos publicados nesta coleção. Volte em breve para acompanhar as novidades.</p>
+    }
+    else
+    {
+        <h2 class="results-heading">Todos os artigos <span class="collection-count">@Model.Count</span></h2>
+        <div class="article-cards">
+            @foreach (var article in Model)
+            {
+                <a class="article-card" asp-controller="Articles" asp-action="Details" asp-route-slug="@article.Slug">
+                    <span class="card-number">ARTIGO @article.CollectionOrder.ToString("00")</span>
+                    <h2>@article.Title</h2>
+                    @if (!string.IsNullOrWhiteSpace(article.Summary))
+                    {
+                        <p>@article.Summary</p>
+                    }
+                    <span class="card-link">Ler artigo →</span>
+                </a>
+            }
+        </div>
+    }
+</main>

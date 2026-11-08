@@ -1,0 +1,111 @@
+@model EuFuiEncontrado.Mvc.ViewModels.Admin.AnalyticsDashboardViewModel
+@{
+    ViewData["Title"] = "Analytics";
+}
+<main class="admin-page">
+    <header class="admin-page-header">
+        <div>
+            <p class="eyebrow">PAINEL ADMINISTRATIVO</p>
+            <h1>Analytics</h1>
+            <p>Entenda como os visitantes descobrem e exploram os conteúdos do site.</p>
+        </div>
+    </header>
+    <partial name="_AdminNavigation" />
+
+    @if (TempData["AnalyticsError"] is string error)
+    {
+        <p class="admin-notice">@error</p>
+    }
+
+    <div class="analytics-toolbar">
+        <span>Período analisado</span>
+        <div class="analytics-periods">
+            <a class="@(Model.PeriodDays == 7 ? "active" : "")" asp-action="Index" asp-route-days="7">7 dias</a>
+            <a class="@(Model.PeriodDays == 30 ? "active" : "")" asp-action="Index" asp-route-days="30">30 dias</a>
+            <a class="@(Model.PeriodDays == 90 ? "active" : "")" asp-action="Index" asp-route-days="90">90 dias</a>
+        </div>
+    </div>
+
+    <section class="analytics-metrics">
+        <article><span>Visualizações de página</span><strong>@Model.TotalViews</strong></article>
+        <article><span>Visitantes únicos*</span><strong>@Model.UniqueVisitors</strong></article>
+        <article><span>Artigos lidos</span><strong>@Model.ArticleViews</strong></article>
+        <article><span>Perguntas abertas</span><strong>@Model.QuestionViews</strong></article>
+        <article><span>Acessos ao guia</span><strong>@Model.GuideViews</strong></article>
+        <article><span>Acessos à coleção</span><strong>@Model.CollectionViews</strong></article>
+        <article><span>Cliques no WhatsApp</span><strong>@Model.WhatsAppClicks</strong></article>
+    </section>
+
+    <section class="analytics-grid">
+        <article class="analytics-card">
+            <h2>Visualizações por dia</h2>
+            @if (Model.DailyViews.Any(x => x.Count > 0))
+            {
+                <div class="analytics-bars">
+                    @foreach (var day in Model.DailyViews)
+                    {
+                        var max = Math.Max(1, Model.DailyViews.Max(x => x.Count));
+                        <div class="analytics-bar-item" title="@day.DateLabel: @day.Count">
+                            <span class="analytics-bar-value">@day.Count</span>
+                            <div class="analytics-bar-track"><i style="height:@(Math.Max(3, day.Count * 100 / max))%"></i></div>
+                            <small>@day.DateLabel</small>
+                        </div>
+                    }
+                </div>
+            }
+            else
+            {
+                <p class="analytics-empty">Ainda não há visualizações neste período.</p>
+            }
+        </article>
+        <article class="analytics-card">
+            <h2>Dispositivos</h2>
+            @if (Model.Devices.Count > 0)
+            {
+                @foreach (var item in Model.Devices)
+                {
+                    <div class="analytics-rank-row"><span>@item.Label</span><strong>@item.Count</strong></div>
+                }
+            }
+            else { <p class="analytics-empty">Sem dados disponíveis.</p> }
+        </article>
+    </section>
+
+    <section class="analytics-grid">
+        <article class="analytics-card">
+            <h2>Artigos mais lidos</h2>
+            @if (Model.TopArticles.Count > 0)
+            {
+                @foreach (var item in Model.TopArticles)
+                {
+                    <div class="analytics-rank-row"><span>@item.Label</span><strong>@item.Count</strong></div>
+                }
+            }
+            else { <p class="analytics-empty">Nenhum artigo visualizado neste período.</p> }
+        </article>
+        <article class="analytics-card">
+            <h2>Perguntas mais acessadas</h2>
+            @if (Model.TopQuestions.Count > 0)
+            {
+                @foreach (var item in Model.TopQuestions)
+                {
+                    <div class="analytics-rank-row"><span>@item.Label</span><strong>@item.Count</strong></div>
+                }
+            }
+            else { <p class="analytics-empty">Nenhuma pergunta visualizada neste período.</p> }
+        </article>
+        <article class="analytics-card">
+            <h2>Páginas de origem internas</h2>
+            @if (Model.TopPreviousPages.Count > 0)
+            {
+                @foreach (var item in Model.TopPreviousPages)
+                {
+                    <div class="analytics-rank-row"><span>@item.Label</span><strong>@item.Count</strong></div>
+                }
+            }
+            else { <p class="analytics-empty">Ainda não há caminhos de navegação registrados.</p> }
+        </article>
+    </section>
+
+    <p class="analytics-footnote">* Visitantes únicos são estimativas baseadas em um identificador aleatório salvo no navegador somente após o consentimento. Uma pessoa pode ser contada novamente em outro navegador ou dispositivo. Os dados começam a ser coletados após a publicação desta versão; visitas anteriores não são recuperadas.</p>
+</main>

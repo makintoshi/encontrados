@@ -1,0 +1,21 @@
+@model EuFuiEncontrado.Mvc.ViewModels.Admin.QuestionEditViewModel
+@{ ViewData["Title"] = Model.Id is null ? "Nova pergunta" : "Editar pergunta"; var isNew = Model.Id is null; }
+<main class="admin-page admin-editor"><header class="admin-page-header"><div><p class="eyebrow">PAINEL ADMINISTRATIVO</p><h1>@ViewData["Title"]</h1><p>Escolha os artigos que ajudam a responder a esta pergunta.</p></div></header><partial name="_AdminNavigation" />
+<form asp-action="@(isNew ? "Create" : "Edit")" asp-route-id="@Model.Id" method="post" class="admin-form">
+@Html.AntiForgeryToken()<div asp-validation-summary="ModelOnly" class="validation-summary"></div>
+<div class="admin-form-grid">
+<label class="wide">Pergunta<input asp-for="Text" /><span asp-validation-for="Text"></span></label>
+<label>Slug<input asp-for="Slug" placeholder="ex.: deus-se-importa-comigo" /><span asp-validation-for="Slug"></span></label>
+<label>Ordem de exibição<input asp-for="DisplayOrder" type="number" min="0" /></label>
+<label class="wide">Descrição curta<textarea asp-for="ShortDescription" rows="2"></textarea></label>
+<label class="wide">Imagem<input asp-for="Image" /><div class="media-upload"><input type="file" accept="image/jpeg,image/png,image/webp" data-media-file /><button type="button" class="admin-upload-button" data-media-upload data-target="Image">Enviar imagem</button><span data-media-status aria-live="polite">JPG, PNG ou WebP · até 5 MB</span></div><img class="media-preview" data-media-preview alt="Prévia da imagem" /></label>
+<label class="check-line"><input asp-for="IsFeatured" /> Exibir na página inicial</label>
+</div>
+<section class="association-panel"><h2>Artigos recomendados</h2><p>Selecione os conteúdos que respondem ou ajudam a aprofundar esta pergunta. A ordem das recomendações segue a ordem da lista de artigos cadastrados.</p>
+<div class="article-choice-list">
+@foreach(var article in Model.Articles){<label class="article-choice"><input type="checkbox" name="SelectedArticleIds" value="@article.Id" checked="@Model.SelectedArticleIds.Contains(article.Id)" /><span><strong>@article.Title</strong><small>@article.CollectionId · @article.Id</small></span></label>}
+@if(Model.Articles.Count==0){<p>Nenhum artigo cadastrado.</p>}
+</div></section>
+<input type="hidden" asp-for="Id" />
+<div class="admin-form-actions"><button class="button button-blue" type="submit">Salvar pergunta</button><a asp-action="Index" class="admin-cancel">Cancelar</a></div>
+</form></main>

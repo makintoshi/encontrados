@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="EuFuiEncontrado.Mvc/EuFuiEncontrado.Mvc.csproj" />
+  <Project Path="GeradorSenhaAdmin/GeradorSenhaAdmin.csproj" />
+</Solution>

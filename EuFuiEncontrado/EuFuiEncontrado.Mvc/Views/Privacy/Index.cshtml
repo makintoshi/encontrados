@@ -1,0 +1,25 @@
+@{
+    ViewData["Title"] = "Privacidade";
+}
+<main class="listing-page">
+    <header class="listing-header">
+        <a class="text-link" asp-controller="Home" asp-action="Index">← Voltar ao início</a>
+        <p class="eyebrow">TRANSPARÊNCIA</p>
+        <h1>Privacidade e dados de navegação</h1>
+        <p>O Eu Fui Encontrado pode registrar métricas anônimas de navegação para entender quais páginas e conteúdos são mais acessados e melhorar a experiência do site.</p>
+    </header>
+    <article class="article-body">
+        <h2>Quais dados são registrados?</h2>
+        <p>Somente quando você aceita a coleta, registramos o tipo de página ou interação, o caminho da página sem parâmetros de endereço, o conteúdo visualizado quando aplicável, data e hora, uma identificação aleatória do navegador, categoria aproximada do dispositivo e, quando disponível, o domínio de origem.</p>
+        <h2>O que não coletamos para Analytics?</h2>
+        <p>Não registramos nome, e-mail, endereço IP, número de telefone, conteúdo de formulários, localização precisa ou o texto digitado por você.</p>
+        <h2>Consentimento e escolha</h2>
+        <p>A coleta de Analytics é opcional. Você pode recusar no aviso exibido no site. Se aceitar e depois quiser retirar o consentimento, use as configurações de privacidade do navegador para limpar os dados locais deste site. A identificação aleatória fica armazenada no navegador somente para estimar visitantes únicos e não identifica você diretamente.</p>
+        <button type="button" id="analytics-change-consent" class="analytics-consent-secondary">Alterar minhas preferências de Analytics</button>
+        <h2>Finalidade e armazenamento</h2>
+        <p>Os eventos são armazenados no Firestore, serviço usado pela infraestrutura do site, e acessados somente pela área administrativa autenticada. Os dados são usados para estatísticas agregadas, como visualizações e conteúdos mais acessados.</p>
+        <h2>Contato</h2>
+        <p>Para dúvidas sobre privacidade, utilize o canal de contato informado no site.</p>
+        <p><small>Esta página descreve a implementação de Analytics. Antes da publicação, revise os dados de contato e a política de privacidade institucional aplicável ao projeto.</small></p>
+    </article>
+</main>

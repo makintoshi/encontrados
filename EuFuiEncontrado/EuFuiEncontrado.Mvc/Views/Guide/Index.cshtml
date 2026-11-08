@@ -1,0 +1,72 @@
+@model EuFuiEncontrado.Mvc.ViewModels.Guide.GuideViewModel
+@{
+    ViewData["Title"] = "Por onde começar?";
+}
+<main class="guide-page">
+    <section class="guide-panel">
+        <a class="text-link" asp-controller="Home" asp-action="Index">← Voltar ao início</a>
+        <p class="eyebrow">UMA JORNADA NO SEU TEMPO</p>
+        <h1>Por onde você gostaria de começar?</h1>
+        <p class="guide-lead">Não existe uma ordem obrigatória. Escolha o assunto que mais combina com o que você procura agora. Vamos indicar uma pergunta ou alguns artigos para você explorar.</p>
+
+        <form asp-controller="Guide" asp-action="Recommend" method="post">
+            @Html.AntiForgeryToken()
+            <div class="guide-options">
+                @foreach (var option in Model.Options)
+                {
+                    <label class="guide-option">
+                        <input type="radio" name="SelectedOption" value="@option.Key"
+                               checked="@(Model.SelectedOption == option.Key)" />
+                        <span class="guide-option-icon" aria-hidden="true">@option.Icon</span>
+                        <span class="guide-option-copy">
+                            <strong>@option.Title</strong>
+                            <small>@option.Description</small>
+                        </span>
+                        <span class="guide-option-arrow" aria-hidden="true">→</span>
+                    </label>
+                }
+            </div>
+            <span asp-validation-for="SelectedOption" class="validation-message"></span>
+            <button class="button button-blue guide-submit" type="submit">Encontrar conteúdos <span>→</span></button>
+        </form>
+
+        @if (Model.HasResult && !string.IsNullOrWhiteSpace(Model.ResultTitle))
+        {
+            <section class="guide-results" aria-live="polite">
+                <p class="eyebrow">UM CAMINHO PARA EXPLORAR</p>
+                <h2>@Model.ResultTitle</h2>
+                @if (!string.IsNullOrWhiteSpace(Model.ResultMessage))
+                {
+                    <p>@Model.ResultMessage</p>
+                }
+
+                @if (!string.IsNullOrWhiteSpace(Model.ResultQuestionSlug))
+                {
+                    <a class="text-link" asp-controller="Questions" asp-action="Details" asp-route-slug="@Model.ResultQuestionSlug">
+                        Ler resposta completa →
+                    </a>
+                }
+
+                @if (Model.RecommendedArticles.Count > 0)
+                {
+                    <h3 class="guide-recommendation-heading">Artigos recomendados</h3>
+                    <div class="guide-result-list">
+                    @foreach (var article in Model.RecommendedArticles)
+                    {
+                        <a asp-controller="Articles" asp-action="Details" asp-route-slug="@article.Slug">
+                            <span>@article.Title</span><b>→</b>
+                        </a>
+                    }
+                    </div>
+                }
+                else if (string.IsNullOrWhiteSpace(Model.ResultQuestionSlug))
+                {
+                    <p>Os conteúdos desta opção ainda não estão publicados. Você pode explorar outras perguntas e artigos enquanto isso.</p>
+                }
+
+                <a class="text-link" href="@Model.ExploreQuestionsUrl">Explorar outras perguntas →</a>
+                <p class="guide-privacy">Suas escolhas não são salvas. Você pode explorar livremente e voltar quando quiser.</p>
+            </section>
+        }
+    </section>
+</main>

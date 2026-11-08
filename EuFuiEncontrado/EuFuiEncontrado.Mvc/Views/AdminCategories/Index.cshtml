@@ -1,0 +1,11 @@
+@model IReadOnlyList<EuFuiEncontrado.Mvc.Models.Category>
+@{ ViewData["Title"] = "Gerenciar temas"; }
+<main class="admin-page">
+<header class="admin-page-header"><div><p class="eyebrow">PAINEL ADMINISTRATIVO</p><h1>Temas</h1><p>Organize os assuntos e associe artigos a cada tema.</p></div><a class="button button-blue" asp-action="Create">Novo tema ＋</a></header>
+<partial name="_AdminNavigation" />
+<div class="admin-table-wrap"><table class="admin-table"><thead><tr><th>Tema</th><th>Ordem</th><th>Status</th><th>Ações</th></tr></thead><tbody>
+@foreach (var item in Model) { <tr><td><strong>@item.Name</strong><small>@item.Slug</small></td><td>@item.DisplayOrder</td><td><span class="status-pill status-@item.Status">@item.Status</span></td><td class="admin-actions"><a asp-action="Edit" asp-route-id="@item.Id">Editar / associar artigos</a>
+@if(item.Status != "published"){<form asp-action="Publish" asp-route-id="@item.Id" method="post">@Html.AntiForgeryToken()<button>Publicar</button></form>}
+@if(item.Status != "archived"){<form asp-action="Archive" asp-route-id="@item.Id" method="post">@Html.AntiForgeryToken()<button>Arquivar</button></form>}</td></tr> }
+@if(Model.Count==0){<tr><td colspan="4" class="admin-empty">Nenhum tema cadastrado.</td></tr>}
+</tbody></table></div></main>
