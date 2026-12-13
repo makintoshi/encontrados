@@ -5,7 +5,10 @@
 <main class="admin-page">
     <header class="admin-page-header">
         <div><p class="eyebrow">PAINEL ADMINISTRATIVO</p><h1>Artigos</h1><p>Gerencie rascunhos, publicações e conteúdos arquivados.</p></div>
-        <a class="button button-blue" asp-action="Create">Novo artigo <span>＋</span></a>
+        <div class="admin-header-actions">
+            <a class="button button-secondary" asp-action="Export">Exportar artigos (JSON) <span>↓</span></a>
+            <a class="button button-blue" asp-action="Create">Novo artigo <span>＋</span></a>
+        </div>
     </header>
     <partial name="_AdminNavigation" />
     <div class="admin-toolbar">

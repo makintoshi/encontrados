@@ -7,6 +7,7 @@ namespace EuFuiEncontrado.Mvc.Controllers;
 public class HomeController(
     IArticleRepository articleRepository,
     IQuestionRepository questionRepository,
+    ICategoryRepository categoryRepository,
     ILogger<HomeController> logger) : Controller
 {
     public async Task<IActionResult> Index(CancellationToken cancellationToken)
@@ -16,13 +17,15 @@ public class HomeController(
             var articlesTask = articleRepository.GetPublishedCollectionAsync(
                 "conhecendo-jesus", cancellationToken);
             var questionsTask = questionRepository.GetPublishedFeaturedAsync(cancellationToken);
+            var categoriesTask = categoryRepository.GetPublishedFeaturedAsync(cancellationToken);
 
-            await Task.WhenAll(articlesTask, questionsTask);
+            await Task.WhenAll(articlesTask, questionsTask, categoriesTask);
 
             var model = new HomeIndexViewModel
             {
                 KnowingJesusArticles = await articlesTask,
-                FeaturedQuestions = await questionsTask
+                FeaturedQuestions = await questionsTask,
+                FeaturedCategories = await categoriesTask
             };
 
             return View(model);

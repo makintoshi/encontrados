@@ -11,6 +11,7 @@
     <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false">☰</button>
     <nav class="main-nav" aria-label="Navegação principal">
         <a asp-controller="Articles" asp-action="Collection">Conheça Jesus <span>⌄</span></a>
+        <a asp-controller="Categories" asp-action="Index">Temas</a>
         <a href="#perguntas">Encontre respostas</a>
         <a href="#guia">Por onde começar?</a>
         <a href="#evangelho">O Evangelho</a>
@@ -60,7 +61,9 @@
                 @for (var i = 0; i < Model.FeaturedQuestions.Count; i++)
                 {
                     var question = Model.FeaturedQuestions[i];
-                    <a class="question-card @(questionStyles[i % questionStyles.Length])" asp-controller="Questions" asp-action="Details" asp-route-slug="@question.Slug">
+                    <a class="question-card @(questionStyles[i % questionStyles.Length])"
+                       style="@(string.IsNullOrWhiteSpace(question.Image) ? null : $"background-image: url('{question.Image}')")"
+                       asp-controller="Questions" asp-action="Details" asp-route-slug="@question.Slug">
                         <span>@question.Text</span><b>↗</b>
                     </a>
                 }
@@ -74,6 +77,42 @@
             }
         </div>
         <p class="section-footnote">Perguntas sinceras merecem espaço, atenção e respostas.</p>
+    </section>
+
+    <section class="themes-section section-light" id="temas">
+        <div class="themes-section-heading">
+            <p class="eyebrow">EXPLORE POR TEMA</p>
+            <h2>Encontre conteúdos para sua jornada</h2>
+            <p>Explore diferentes assuntos e descubra o que a Bíblia ensina.</p>
+        </div>
+        @if (Model?.FeaturedCategories?.Count > 0)
+        {
+            <div class="theme-grid theme-grid-home">
+                @foreach (var theme in Model.FeaturedCategories)
+                {
+                    <a class="theme-card" asp-controller="Categories" asp-action="Details" asp-route-slug="@theme.Slug">
+                        @if (!string.IsNullOrWhiteSpace(theme.CoverImage))
+                        {
+                            <div class="theme-card-image"><img src="@theme.CoverImage" alt="" loading="lazy" /></div>
+                        }
+                        else
+                        {
+                            <div class="theme-card-image theme-card-placeholder" aria-hidden="true">
+                                <span>@theme.DisplayOrder.ToString("00")</span>
+                            </div>
+                        }
+                        <div class="theme-card-content">
+                            <h3>@theme.Name</h3>
+                            <p>@theme.Description</p>
+                            <span class="theme-card-link">Explorar tema <b>→</b></span>
+                        </div>
+                    </a>
+                }
+            </div>
+        }
+        <div class="themes-section-footer">
+            <a class="button button-blue" asp-controller="Categories" asp-action="Index">Ver todos os temas <span>→</span></a>
+        </div>
     </section>
 
     <section class="collection" id="colecao">
@@ -134,7 +173,7 @@
         <a class="brand footer-brand" href="#"><span>EU FUI<br>ENCONTRADO</span><i></i></a>
         <p>Um espaço para conhecer Jesus, encontrar respostas e descobrir o que Ele oferece para a sua vida.</p>
         <nav aria-label="Links do rodapé">
-            <a asp-controller="Articles" asp-action="Collection">Conheça Jesus</a><a href="#perguntas">Encontre respostas</a>
+            <a asp-controller="Articles" asp-action="Collection">Conheça Jesus</a><a asp-controller="Categories" asp-action="Index">Explore por tema</a><a href="#perguntas">Encontre respostas</a>
             <a href="#evangelho">O Evangelho</a><a href="#sobre">Sobre o projeto</a>
         </nav>
     </div>

@@ -3,6 +3,7 @@ namespace EuFuiEncontrado.Mvc.Repositories;
 public interface ICategoryRepository
 {
     Task<IReadOnlyList<Category>> GetPublishedFeaturedAsync(CancellationToken cancellationToken = default);
+    Task<IReadOnlyList<Category>> GetPublishedAllAsync(CancellationToken cancellationToken = default);
     Task<Category?> GetPublishedBySlugAsync(string slug, CancellationToken cancellationToken = default);
     Task<IReadOnlyList<Article>> GetPublishedArticlesAsync(string categoryId, CancellationToken cancellationToken = default);
     Task<IReadOnlyList<Category>> GetAllForAdminAsync(CancellationToken cancellationToken = default);

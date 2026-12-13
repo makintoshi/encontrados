@@ -8,6 +8,21 @@ public class CategoriesController(
     ICategoryRepository categoryRepository,
     ILogger<CategoriesController> logger) : Controller
 {
+    [HttpGet("/temas")]
+    public async Task<IActionResult> Index(CancellationToken cancellationToken)
+    {
+        try
+        {
+            var categories = await categoryRepository.GetPublishedAllAsync(cancellationToken);
+            return View("Index", categories);
+        }
+        catch (Exception exception)
+        {
+            logger.LogError(exception, "Falha ao carregar a lista de temas publicados.");
+            return StatusCode(503);
+        }
+    }
+
     [HttpGet("/temas/{slug}")]
     public async Task<IActionResult> Details(string slug, CancellationToken cancellationToken)
     {

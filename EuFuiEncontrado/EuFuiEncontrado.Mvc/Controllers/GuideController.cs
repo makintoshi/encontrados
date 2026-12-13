@@ -57,6 +57,11 @@ public class GuideController(
                 model.ResultMessage = option.Description;
                 model.RecommendedArticles = await articleRepository.GetPublishedByIdsAsync(
                     option.ArticleIds, cancellationToken);
+
+                if (model.RecommendedArticles.Count == 0)
+                {
+                    model.ResultMessage = "O conteúdo específico desta opção ainda não está publicado. Enquanto isso, você pode explorar a coleção Conhecendo Jesus e continuar descobrindo a mensagem do Evangelho.";
+                }
             }
 
             model.HasResult = true;

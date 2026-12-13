@@ -3,8 +3,20 @@
     ViewData["Title"] = Model.Category.Name;
 }
 <main class="listing-page">
-    <header class="listing-header">
+    <header class="listing-header theme-detail-header">
         <a class="text-link" asp-controller="Home" asp-action="Index">← Início</a>
+        @if (!string.IsNullOrWhiteSpace(Model.Category.CoverImage))
+        {
+            <div class="theme-detail-image">
+                <img src="@Model.Category.CoverImage" alt="@Model.Category.Name" fetchpriority="high" />
+            </div>
+        }
+        else
+        {
+            <div class="theme-detail-image theme-detail-image-placeholder" aria-hidden="true">
+                <span>@Model.Category.Name</span>
+            </div>
+        }
         <p class="eyebrow">EXPLORE POR TEMA</p>
         <h1>@Model.Category.Name</h1>
         <p>@Model.Category.Description</p>

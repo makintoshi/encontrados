@@ -61,6 +61,8 @@ public sealed class AdminMediaController(
 
     private static bool HasValidImageSignature(Stream stream, string extension)
     {
+        // CopyToAsync deixa o stream na posição final; a assinatura precisa ser lida desde o início.
+        stream.Position = 0;
         Span<byte> header = stackalloc byte[12];
         var read = stream.Read(header);
         stream.Position = 0;

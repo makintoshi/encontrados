@@ -4,6 +4,7 @@ using EuFuiEncontrado.Mvc.ViewModels.Admin;
 using EuFuiEncontrado.Mvc.Content;
 using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
+using System.Text.Json;
 
 namespace EuFuiEncontrado.Mvc.Controllers;
 
@@ -16,6 +17,41 @@ public class AdminArticlesController(IArticleRepository repository, ILogger<Admi
     {
         var articles = await repository.GetAllForAdminAsync(cancellationToken);
         return View(articles);
+    }
+
+    [HttpGet("exportar")]
+    public async Task<IActionResult> Export(CancellationToken cancellationToken)
+    {
+        var articles = await repository.GetAllForAdminAsync(cancellationToken);
+        var export = articles.Select(article => new
+        {
+            id = article.Id,
+            slug = article.Slug,
+            title = article.Title,
+            summary = article.Summary,
+            intro = article.Intro,
+            body = article.Body,
+            collectionId = article.CollectionId,
+            collectionOrder = article.CollectionOrder,
+            categoryIds = article.CategoryIds,
+            relatedArticleIds = article.RelatedArticleIds,
+            referenceTexts = article.ReferenceTexts,
+            tags = article.Tags,
+            coverImage = article.CoverImage,
+            status = article.Status,
+            createdAtUtc = article.CreatedAtUtc,
+            updatedAtUtc = article.UpdatedAtUtc,
+            publishedAtUtc = article.PublishedAtUtc,
+            seoTitle = article.SeoTitle,
+            seoDescription = article.SeoDescription
+        }).ToList();
+
+        var json = JsonSerializer.SerializeToUtf8Bytes(export, new JsonSerializerOptions(JsonSerializerDefaults.Web)
+        {
+            WriteIndented = true
+        });
+        var fileName = $"artigos-eu-fui-encontrado-{DateTime.UtcNow:yyyyMMdd-HHmmss}.json";
+        return File(json, "application/json; charset=utf-8", fileName);
     }
 
     [HttpGet("novo")]

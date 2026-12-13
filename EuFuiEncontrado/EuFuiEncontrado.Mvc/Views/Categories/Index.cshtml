@@ -1,0 +1,42 @@
+@model IReadOnlyList<EuFuiEncontrado.Mvc.Models.Category>
+@{
+    ViewData["Title"] = "Explore por tema";
+}
+<main class="listing-page themes-page">
+    <header class="listing-header">
+        <a class="text-link" asp-controller="Home" asp-action="Index">← Início</a>
+        <p class="eyebrow">EXPLORE POR TEMA</p>
+        <h1>Encontre conteúdos para sua jornada</h1>
+        <p>Escolha um assunto e descubra conteúdos que ajudam você a conhecer Jesus, compreender o Evangelho e caminhar na fé.</p>
+    </header>
+
+    @if (Model.Count == 0)
+    {
+        <p class="empty-state">Ainda não há temas publicados. Volte em breve para explorar novos conteúdos.</p>
+    }
+    else
+    {
+        <div class="theme-grid">
+            @foreach (var theme in Model)
+            {
+                <a class="theme-card" asp-controller="Categories" asp-action="Details" asp-route-slug="@theme.Slug">
+                    @if (!string.IsNullOrWhiteSpace(theme.CoverImage))
+                    {
+                        <div class="theme-card-image"><img src="@theme.CoverImage" alt="Imagem do tema @theme.Name" loading="lazy" /></div>
+                    }
+                    else
+                    {
+                        <div class="theme-card-image theme-card-placeholder" aria-hidden="true">
+                            <span>@theme.DisplayOrder.ToString("00")</span>
+                        </div>
+                    }
+                    <div class="theme-card-content">
+                        <h2>@theme.Name</h2>
+                        <p>@theme.Description</p>
+                        <span class="theme-card-link">Explorar tema <b>→</b></span>
+                    </div>
+                </a>
+            }
+        </div>
+    }
+</main>

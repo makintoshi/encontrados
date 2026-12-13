@@ -9,11 +9,25 @@ public sealed class CategoryRepository(FirestoreDb firestoreDb) : ICategoryRepos
     {
         var snapshot = await firestoreDb.Collection("categories")
             .WhereEqualTo("status", ContentStatus.Published)
-            .WhereEqualTo("isFeatured", true)
-            .OrderBy("displayOrder")
             .GetSnapshotAsync(cancellationToken);
 
-        return snapshot.Documents.Select(document => document.ConvertTo<Category>()).ToList();
+        return snapshot.Documents
+            .Select(document => document.ConvertTo<Category>())
+            .Where(category => category.IsFeatured)
+            .OrderBy(category => category.DisplayOrder)
+            .ToList();
+    }
+
+    public async Task<IReadOnlyList<Category>> GetPublishedAllAsync(CancellationToken cancellationToken = default)
+    {
+        var snapshot = await firestoreDb.Collection("categories")
+            .WhereEqualTo("status", ContentStatus.Published)
+            .GetSnapshotAsync(cancellationToken);
+
+        return snapshot.Documents
+            .Select(document => document.ConvertTo<Category>())
+            .OrderBy(category => category.DisplayOrder)
+            .ToList();
     }
 
     public async Task<Category?> GetPublishedBySlugAsync(string slug, CancellationToken cancellationToken = default)
