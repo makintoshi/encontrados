@@ -5,8 +5,7 @@ WORKDIR /app
 
 COPY . .
 
-RUN dotnet publish -c Release -o output
-
+RUN dotnet publish ./EuFuiEncontrado.Mvc/EuFuiEncontrado.Mvc.csproj -c Release -o output
 
 # Runtime
 FROM mcr.microsoft.com/playwright/dotnet:v1.62.0-noble
