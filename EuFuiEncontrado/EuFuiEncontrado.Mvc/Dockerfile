@@ -1,21 +1,23 @@
+# Build
+FROM mcr.microsoft.com/dotnet/sdk:8.0 AS build-env
 
-FROM mcr.microsoft.com/dotnet/sdk:8.0 AS build
-WORKDIR /src
-
-COPY ["EuFuiEncontrado.Mvc.csproj", "./"]
-RUN dotnet restore "EuFuiEncontrado.Mvc.csproj"
-
-COPY . .
-RUN dotnet publish "EuFuiEncontrado.Mvc.csproj" \
-    -c Release \
-    -o /app/publish \
-    /p:UseAppHost=false
-
-FROM mcr.microsoft.com/dotnet/aspnet:8.0 AS final
 WORKDIR /app
 
-COPY --from=build /app/publish .
+COPY . .
 
-ENV ASPNETCORE_ENVIRONMENT=Production
+RUN dotnet publish -c Release -o output
 
-CMD ["sh", "-c", "printf '%s' \"$GOOGLE_CREDENTIALS_BASE64\" | base64 -d > /tmp/google-credentials.json && export GOOGLE_APPLICATION_CREDENTIALS=/tmp/google-credentials.json && exec dotnet EuFuiEncontrado.Mvc.dll --urls http://0.0.0.0:${PORT:-8080}"]
+
+# Runtime
+FROM mcr.microsoft.com/playwright/dotnet:v1.62.0-noble
+
+WORKDIR /app
+
+# Instala o ASP.NET Core Runtime 8
+RUN apt-get update \
+    && apt-get install -y aspnetcore-runtime-8.0 \
+    && rm -rf /var/lib/apt/lists/*
+
+COPY --from=build-env /app/output .
+
+ENTRYPOINT ["dotnet", "EuFuiEncontrado.Mvc.dll"]
