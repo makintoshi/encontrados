@@ -46,7 +46,11 @@ builder.Services.AddAuthentication(CookieAuthenticationDefaults.AuthenticationSc
 builder.Services.AddAuthorization();
 builder.Services.AddFirestore(builder.Configuration);
 builder.Services.Configure<MediaStorageOptions>(builder.Configuration.GetSection(MediaStorageOptions.SectionName));
-builder.Services.AddSingleton(_ => StorageClient.Create());
+builder.Services.AddSingleton(_ =>
+{
+    var credential = GoogleCloudCredentialFactory.Create();
+    return StorageClient.Create(credential);
+});
 builder.Services.AddScoped<IMediaStorageService, GoogleCloudMediaStorageService>();
 
 builder.Services.AddScoped<IArticleRepository, ArticleRepository>();

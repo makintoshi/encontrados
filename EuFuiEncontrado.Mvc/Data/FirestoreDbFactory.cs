@@ -21,5 +21,14 @@ public sealed class FirestoreDbFactory
                 "Configure Firestore:ProjectId no appsettings ou FIRESTORE_PROJECT_ID.");
     }
 
-    public FirestoreDb Create() => FirestoreDb.Create(_options.ProjectId);
+    public FirestoreDb Create()
+    {
+        var builder = new FirestoreDbBuilder
+        {
+            ProjectId = _options.ProjectId,
+            GoogleCredential = GoogleCloudCredentialFactory.Create()
+        };
+
+        return builder.Build();
+    }
 }
