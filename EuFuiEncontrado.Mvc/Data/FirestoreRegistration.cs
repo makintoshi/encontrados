@@ -1,3 +1,4 @@
+
 using Google.Cloud.Firestore;
 using Microsoft.Extensions.Options;
 
@@ -13,19 +14,19 @@ public static class FirestoreRegistration
         {
             configuration.GetSection(FirestoreOptions.SectionName).Bind(options);
 
-            var projectIdFromEnvironment = Environment.GetEnvironmentVariable("FIRESTORE_PROJECT_ID");
+            var projectIdFromEnvironment =
+                Environment.GetEnvironmentVariable("FIRESTORE_PROJECT_ID");
+
             if (!string.IsNullOrWhiteSpace(projectIdFromEnvironment))
                 options.ProjectId = projectIdFromEnvironment;
         });
 
+        services.AddSingleton<FirestoreDbFactory>();
+
         services.AddSingleton(provider =>
         {
-            var options = provider.GetRequiredService<IOptions<FirestoreOptions>>().Value;
-            if (string.IsNullOrWhiteSpace(options.ProjectId))
-                throw new InvalidOperationException(
-                    "Defina Firestore:ProjectId ou a variável FIRESTORE_PROJECT_ID.");
-
-            return FirestoreDb.Create(options.ProjectId);
+            var factory = provider.GetRequiredService<FirestoreDbFactory>();
+            return factory.Create();
         });
 
         return services;
