@@ -2,6 +2,7 @@ using EuFuiEncontrado.Mvc.Content;
 using EuFuiEncontrado.Mvc.Data;
 using EuFuiEncontrado.Mvc.Repositories;
 using EuFuiEncontrado.Mvc.Security;
+using EuFuiEncontrado.Mvc.Services.Guide;
 using EuFuiEncontrado.Mvc.Media;
 using Google.Cloud.Storage.V1;
 using Microsoft.AspNetCore.Authentication.Cookies;
@@ -57,6 +58,8 @@ builder.Services.AddScoped<IArticleRepository, ArticleRepository>();
 builder.Services.AddScoped<ICategoryRepository, CategoryRepository>();
 builder.Services.AddScoped<IQuestionRepository, QuestionRepository>();
 builder.Services.AddScoped<IAnalyticsRepository, AnalyticsRepository>();
+builder.Services.AddSingleton<IGuideFlowService, GuideFlowService>();
+builder.Services.AddScoped<IGuideRecommendationService, GuideRecommendationService>();
 
 var app = builder.Build();
 

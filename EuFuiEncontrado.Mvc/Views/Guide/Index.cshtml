@@ -1,72 +1,167 @@
 @model EuFuiEncontrado.Mvc.ViewModels.Guide.GuideViewModel
 @{
     ViewData["Title"] = "Por onde começar?";
+    var flow = Model.Flow;
+    var isResult = flow?.IsComplete == true && flow.Result is not null;
+    var journeyName = flow?.JourneyTitle;
 }
 <main class="guide-page">
     <section class="guide-panel">
         <a class="text-link" asp-controller="Home" asp-action="Index">← Voltar ao início</a>
         <p class="eyebrow">UMA JORNADA NO SEU TEMPO</p>
-        <h1>Por onde você gostaria de começar?</h1>
-        <p class="guide-lead">Não existe uma ordem obrigatória. Escolha o assunto que mais combina com o que você procura agora. Vamos indicar uma pergunta ou alguns artigos para você explorar.</p>
 
-        <form asp-controller="Guide" asp-action="Recommend" method="post">
-            @Html.AntiForgeryToken()
-            <div class="guide-options">
-                @foreach (var option in Model.Options)
-                {
-                    <label class="guide-option">
-                        <input type="radio" name="SelectedOption" value="@option.Key"
-                               checked="@(Model.SelectedOption == option.Key)" />
-                        <span class="guide-option-icon" aria-hidden="true">@option.Icon</span>
-                        <span class="guide-option-copy">
-                            <strong>@option.Title</strong>
-                            <small>@option.Description</small>
-                        </span>
-                        <span class="guide-option-arrow" aria-hidden="true">→</span>
-                    </label>
-                }
+        @if (!isResult && flow?.Question is not null)
+        {
+            <div class="guide-progress" aria-label="Etapa @flow.Progress de @flow.TotalSteps">
+                <div class="guide-progress-label"><span>ETAPA @flow.Progress DE @flow.TotalSteps</span><span>@(flow.Progress * 100 / flow.TotalSteps)%</span></div>
+                <div class="guide-progress-track"><span style="width:@(flow.Progress * 100 / flow.TotalSteps)%"></span></div>
             </div>
-            <span asp-validation-for="SelectedOption" class="validation-message"></span>
-            <button class="button button-blue guide-submit" type="submit">Encontrar conteúdos <span>→</span></button>
-        </form>
 
-        @if (Model.HasResult && !string.IsNullOrWhiteSpace(Model.ResultTitle))
+            @if (!string.IsNullOrWhiteSpace(journeyName))
+            {
+                <p class="guide-journey-label">@journeyName</p>
+            }
+
+            <h1>@flow.Question.Prompt</h1>
+            <p class="guide-lead">Não existe resposta certa ou errada. Escolha a opção que mais se aproxima do que você procura neste momento.</p>
+
+            <form asp-controller="Guide" asp-action="Answer" method="post" data-guide-auto-submit>
+                @Html.AntiForgeryToken()
+                <input type="hidden" asp-for="CurrentStep" value="@flow.Step" />
+                <input type="hidden" asp-for="JourneyId" />
+                <input type="hidden" asp-for="SecondChoiceId" />
+                <input type="hidden" asp-for="ThirdChoiceId" />
+                <div class="guide-options">
+                    @foreach (var choice in flow.Question.Choices)
+                    {
+                        <label class="guide-option">
+                            <input type="radio" name="SelectedChoiceId" value="@choice.Id" checked="@(Model.SelectedChoiceId == choice.Id)" />
+                            <span class="guide-option-copy">
+                                <strong>@choice.Text</strong>
+                                @if (!string.IsNullOrWhiteSpace(choice.Description))
+                                {
+                                    <small>@choice.Description</small>
+                                }
+                            </span>
+                            <span class="guide-option-arrow" aria-hidden="true">→</span>
+                        </label>
+                    }
+                </div>
+                @if (!string.IsNullOrWhiteSpace(Model.ValidationMessage))
+                {
+                    <p class="validation-message" role="alert">@Model.ValidationMessage</p>
+                }
+                <div class="guide-actions">
+                    @if (flow.Step == "second")
+                    {
+                        <a class="button button-outline-dark" asp-controller="Guide" asp-action="Index">← Voltar</a>
+                    }
+                    else if (flow.Step == "third")
+                    {
+                        <a class="button button-outline-dark" asp-controller="Guide" asp-action="Index" asp-route-step="second" asp-route-journeyId="@Model.JourneyId">← Voltar</a>
+                    }
+                    <noscript><button class="button button-blue guide-submit" type="submit">Continuar <span>→</span></button></noscript>
+                </div>
+            </form>
+            <p class="guide-privacy">Suas escolhas não são salvas. Você pode voltar e alterar suas respostas quando quiser.</p>
+        }
+        else if (isResult)
         {
             <section class="guide-results" aria-live="polite">
                 <p class="eyebrow">UM CAMINHO PARA EXPLORAR</p>
-                <h2>@Model.ResultTitle</h2>
-                @if (!string.IsNullOrWhiteSpace(Model.ResultMessage))
-                {
-                    <p>@Model.ResultMessage</p>
-                }
+                <h1>@flow!.Result!.ResultTitle</h1>
+                <div class="guide-result-message">@flow.Result.ResultMessage</div>
+                <p class="guide-bible-reference">@flow.Result.BibleReferences</p>
 
-                @if (!string.IsNullOrWhiteSpace(Model.ResultQuestionSlug))
+                @if (Model.PrimaryArticle is not null)
                 {
-                    <a class="text-link" asp-controller="Questions" asp-action="Details" asp-route-slug="@Model.ResultQuestionSlug">
-                        Ler resposta completa →
+                    <h2 class="guide-recommendation-heading">Comece por aqui</h2>
+                    <a class="guide-primary-article" asp-controller="Articles" asp-action="Details" asp-route-slug="@Model.PrimaryArticle.Slug">
+                        <span class="guide-article-kicker">ARTIGO PRINCIPAL</span>
+                        <strong>@Model.PrimaryArticle.Title</strong>
+                        <small>@Model.PrimaryArticle.Summary</small>
+                        <b>Leia o artigo →</b>
                     </a>
                 }
-
-                @if (Model.RecommendedArticles.Count > 0)
+                else
                 {
-                    <h3 class="guide-recommendation-heading">Artigos recomendados</h3>
+                    <p class="guide-content-warning">Não foi possível carregar o artigo principal neste momento. Tente novamente mais tarde.</p>
+                }
+
+                @if (Model.ComplementaryArticles.Count > 0)
+                {
+                    <h2 class="guide-recommendation-heading">Para continuar descobrindo</h2>
                     <div class="guide-result-list">
-                    @foreach (var article in Model.RecommendedArticles)
-                    {
-                        <a asp-controller="Articles" asp-action="Details" asp-route-slug="@article.Slug">
-                            <span>@article.Title</span><b>→</b>
-                        </a>
-                    }
+                        @foreach (var article in Model.ComplementaryArticles)
+                        {
+                            <a asp-controller="Articles" asp-action="Details" asp-route-slug="@article.Slug">
+                                <span><strong>@article.Title</strong><small>@article.Summary</small></span><b>→</b>
+                            </a>
+                        }
                     </div>
                 }
-                else if (string.IsNullOrWhiteSpace(Model.ResultQuestionSlug))
-                {
-                    <p>Os conteúdos desta opção ainda não estão publicados. Você pode explorar outras perguntas e artigos enquanto isso.</p>
-                }
 
-                <a class="text-link" href="@Model.ExploreQuestionsUrl">Explorar outras perguntas →</a>
-                <p class="guide-privacy">Suas escolhas não são salvas. Você pode explorar livremente e voltar quando quiser.</p>
+                <section class="guide-welcome">
+                    <p class="eyebrow">ESTAMOS AQUI PARA ACOLHER VOCÊ</p>
+                    <h2>Quer conversar com alguém?</h2>
+                    <p>Talvez você tenha dúvidas, queira compartilhar um pouco da sua história ou simplesmente conversar com alguém sobre o que está descobrindo.</p>
+                    <p>Você não precisa caminhar sozinho! Nossa equipe de acolhimento está disponível para ouvir você, conversar, orar junto e ajudar no que for possível.</p>
+                    <p>Será uma alegria conhecer você e caminhar ao seu lado nessa descoberta.</p>
+                    @if (!string.IsNullOrWhiteSpace(Model.WhatsAppUrl))
+                    {
+                        <a class="button button-whatsapp" href="@Model.WhatsAppUrl" target="_blank" rel="noopener noreferrer">Conversar com a equipe de acolhimento <span>↗</span></a>
+                    }
+                </section>
+                <div class="guide-result-footer">
+                    <a class="text-link" asp-controller="Guide" asp-action="Index">Refazer minha jornada →</a>
+                    <p class="guide-privacy">Suas escolhas não são salvas. Você pode explorar livremente e voltar quando quiser.</p>
+                </div>
             </section>
+        }
+        else
+        {
+            <h1>O que fez você chegar até aqui?</h1>
+            <p class="guide-lead">Não existe uma ordem obrigatória. Escolha o assunto que mais combina com o que você procura agora. Vamos caminhar juntos nessa descoberta.</p>
+            <form asp-controller="Guide" asp-action="Answer" method="post" data-guide-auto-submit>
+                @Html.AntiForgeryToken()
+                <input type="hidden" name="CurrentStep" value="entry" />
+                <div class="guide-options">
+                    @foreach (var choice in EuFuiEncontrado.Mvc.Services.Guide.GuideFlowCatalog.EntryChoices)
+                    {
+                        <label class="guide-option">
+                            <input type="radio" name="SelectedChoiceId" value="@choice.Id" />
+                            <span class="guide-option-copy"><strong>@choice.Text</strong></span>
+                            <span class="guide-option-arrow" aria-hidden="true">→</span>
+                        </label>
+                    }
+                </div>
+                @if (!string.IsNullOrWhiteSpace(Model.ValidationMessage))
+                {
+                    <p class="validation-message" role="alert">@Model.ValidationMessage</p>
+                }
+                <noscript><button class="button button-blue guide-submit" type="submit">Começar <span>→</span></button></noscript>
+            </form>
+            <p class="guide-privacy">Suas escolhas não são salvas. Explore livremente, no seu tempo.</p>
         }
     </section>
 </main>
+
+<script>
+    (() => {
+        document.querySelectorAll('form[data-guide-auto-submit]').forEach(form => {
+            form.addEventListener('change', event => {
+                const selected = event.target;
+                if (!selected.matches('input[type="radio"][name="SelectedChoiceId"]') || !selected.checked) {
+                    return;
+                }
+
+                if (form.dataset.guideSubmitting === 'true') {
+                    return;
+                }
+
+                form.dataset.guideSubmitting = 'true';
+                form.requestSubmit();
+            });
+        });
+    })();
+</script>

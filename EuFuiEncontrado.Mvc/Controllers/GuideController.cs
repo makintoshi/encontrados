@@ -1,81 +1,143 @@
-using EuFuiEncontrado.Mvc.Repositories;
+using EuFuiEncontrado.Mvc.Services.Guide;
 using EuFuiEncontrado.Mvc.ViewModels.Guide;
 using Microsoft.AspNetCore.Mvc;
 
 namespace EuFuiEncontrado.Mvc.Controllers;
 
 public class GuideController(
-    IQuestionRepository questionRepository,
-    IArticleRepository articleRepository,
+    IGuideFlowService guideFlowService,
+    IGuideRecommendationService recommendationService,
+    IConfiguration configuration,
     ILogger<GuideController> logger) : Controller
 {
-    // O guia não grava respostas, não exige cadastro e não cria perfil do visitante.
+    private const string WhatsAppPhoneFallback = "5511997081315";
+    private const string WhatsAppMessage = "Olá! Conheci o site Eu Fui Encontrado e gostaria de conversar com a equipe de acolhimento.";
+
     [HttpGet("/por-onde-comecar")]
-    public IActionResult Index()
+    public IActionResult Index(
+        string? step,
+        string? journeyId,
+        string? secondChoiceId,
+        string? thirdChoiceId)
     {
         ViewData["AnalyticsEventType"] = "guide_view";
-        return View(new GuideViewModel());
+
+        var flow = step switch
+        {
+            "second" when !string.IsNullOrWhiteSpace(journeyId) => guideFlowService.GetSecondStep(journeyId),
+            "third" when !string.IsNullOrWhiteSpace(journeyId) && !string.IsNullOrWhiteSpace(secondChoiceId)
+                => guideFlowService.GetThirdStep(journeyId, secondChoiceId),
+            _ => guideFlowService.GetEntryStep()
+        };
+
+        var model = new GuideViewModel
+        {
+            Flow = flow,
+            JourneyId = flow.Step == "entry" ? null : journeyId,
+            SecondChoiceId = secondChoiceId
+        };
+
+        return View(model);
     }
 
-    [HttpPost("/por-onde-comecar")]
+    [HttpPost("/por-onde-comecar/responder")]
     [ValidateAntiForgeryToken]
-    public async Task<IActionResult> Recommend(GuideViewModel model, CancellationToken cancellationToken)
+    public IActionResult Answer(GuideViewModel model)
     {
         ViewData["AnalyticsEventType"] = "guide_view";
-        var option = GuideOptions.All.FirstOrDefault(x => x.Key == model.SelectedOption);
-        if (option is null)
+        if (string.IsNullOrWhiteSpace(model.SelectedChoiceId))
+            return ReturnToStep(model, "Escolha uma opção para continuar.");
+
+        switch (model.CurrentStep)
         {
-            ModelState.AddModelError(nameof(model.SelectedOption), "Escolha uma opção para continuar.");
-            return View("Index", model);
+            case "entry":
+                var journey = GuideFlowCatalog.Journeys.FirstOrDefault(x => x.Id == model.SelectedChoiceId);
+                if (journey is null)
+                    return ReturnToStep(model, "Não foi possível identificar essa opção. Escolha novamente.");
+                return RedirectToAction(nameof(Index), new { step = "second", journeyId = journey.Id });
+
+            case "second":
+                if (string.IsNullOrWhiteSpace(model.JourneyId) ||
+                    !guideFlowService.IsValidSecondChoice(model.JourneyId, model.SelectedChoiceId))
+                    return ReturnToStep(model, "Essa opção não pertence a esta jornada. Escolha novamente.");
+                return RedirectToAction(nameof(Index), new
+                {
+                    step = "third",
+                    journeyId = model.JourneyId,
+                    secondChoiceId = model.SelectedChoiceId
+                });
+
+            case "third":
+                if (string.IsNullOrWhiteSpace(model.JourneyId) ||
+                    string.IsNullOrWhiteSpace(model.SecondChoiceId) ||
+                    !guideFlowService.IsValidThirdChoice(model.JourneyId, model.SecondChoiceId, model.SelectedChoiceId))
+                    return ReturnToStep(model, "Essa resposta não é válida para a pergunta selecionada.");
+                return RedirectToAction(nameof(Result), new
+                {
+                    journeyId = model.JourneyId,
+                    secondChoiceId = model.SecondChoiceId,
+                    thirdChoiceId = model.SelectedChoiceId
+                });
+
+            default:
+                return RedirectToAction(nameof(Index));
         }
+    }
+
+    [HttpGet("/por-onde-comecar/resultado")]
+    public async Task<IActionResult> Result(
+        string journeyId,
+        string secondChoiceId,
+        string thirdChoiceId,
+        CancellationToken cancellationToken)
+    {
+        ViewData["AnalyticsEventType"] = "guide_view";
+        var flow = guideFlowService.GetResult(journeyId, secondChoiceId, thirdChoiceId);
+        if (!flow.IsComplete || flow.Result is null)
+            return RedirectToAction(nameof(Index));
 
         try
         {
-            if (!string.IsNullOrWhiteSpace(option.QuestionSlug))
+            var content = await recommendationService.GetAsync(journeyId, thirdChoiceId, cancellationToken);
+            var phone = configuration["Guide:WhatsAppPhone"] ?? WhatsAppPhoneFallback;
+            var message = Uri.EscapeDataString(WhatsAppMessage);
+
+            return View("Index", new GuideViewModel
             {
-                var question = await questionRepository.GetPublishedBySlugAsync(
-                    option.QuestionSlug, cancellationToken);
-
-                if (question is not null)
-                {
-                    model.ResultTitle = question.Text;
-                    model.ResultMessage = question.ShortDescription;
-                    model.ResultQuestionSlug = question.Slug;
-                    model.RecommendedArticles = await articleRepository.GetPublishedByIdsAsync(
-                        question.RecommendedArticleIds, cancellationToken);
-                }
-                else
-                {
-                    model.ResultTitle = option.Title;
-                    model.ResultMessage = "Esta sugestão ainda está sendo preparada. Enquanto isso, você pode explorar os artigos disponíveis abaixo.";
-                    model.RecommendedArticles = [];
-                }
-            }
-            else if (option.ArticleIds is { Count: > 0 })
-            {
-                model.ResultTitle = option.Title;
-                model.ResultMessage = option.Description;
-                model.RecommendedArticles = await articleRepository.GetPublishedByIdsAsync(
-                    option.ArticleIds, cancellationToken);
-
-                if (model.RecommendedArticles.Count == 0)
-                {
-                    model.ResultMessage = "O conteúdo específico desta opção ainda não está publicado. Enquanto isso, você pode explorar a coleção Conhecendo Jesus e continuar descobrindo a mensagem do Evangelho.";
-                }
-            }
-
-            model.HasResult = true;
-            model.ExploreQuestionsUrl = Url.Action("Index", "Home") + "#perguntas";
-            return View("Index", model);
+                Flow = flow,
+                JourneyId = journeyId,
+                SecondChoiceId = secondChoiceId,
+                ThirdChoiceId = thirdChoiceId,
+                PrimaryArticle = content.PrimaryArticle,
+                ComplementaryArticles = content.ComplementaryArticles,
+                WhatsAppUrl = $"https://wa.me/{phone}?text={message}"
+            });
         }
         catch (Exception exception)
         {
-            logger.LogError(exception, "Falha ao gerar recomendações do guia para a opção {Option}.", model.SelectedOption);
-            model.ResultTitle = "Não foi possível carregar as sugestões agora.";
-            model.ResultMessage = "Tente novamente mais tarde ou explore os conteúdos disponíveis na página inicial.";
-            model.ExploreQuestionsUrl = Url.Action("Index", "Home") + "#perguntas";
-            model.HasResult = true;
-            return View("Index", model);
+            logger.LogError(exception, "Falha ao carregar artigos recomendados para a jornada {JourneyId} e resposta {ThirdChoiceId}.", journeyId, thirdChoiceId);
+            var phone = configuration["Guide:WhatsAppPhone"] ?? WhatsAppPhoneFallback;
+            return View("Index", new GuideViewModel
+            {
+                Flow = flow,
+                JourneyId = journeyId,
+                SecondChoiceId = secondChoiceId,
+                ThirdChoiceId = thirdChoiceId,
+                WhatsAppUrl = $"https://wa.me/{phone}?text={Uri.EscapeDataString(WhatsAppMessage)}"
+            });
         }
+    }
+
+    private IActionResult ReturnToStep(GuideViewModel model, string message)
+    {
+        model.ValidationMessage = message;
+        model.Flow = model.CurrentStep switch
+        {
+            "second" when !string.IsNullOrWhiteSpace(model.JourneyId) => guideFlowService.GetSecondStep(model.JourneyId),
+            "third" when !string.IsNullOrWhiteSpace(model.JourneyId) && !string.IsNullOrWhiteSpace(model.SecondChoiceId)
+                => guideFlowService.GetThirdStep(model.JourneyId, model.SecondChoiceId),
+            _ => guideFlowService.GetEntryStep()
+        };
+        return View("Index", model);
     }
 }

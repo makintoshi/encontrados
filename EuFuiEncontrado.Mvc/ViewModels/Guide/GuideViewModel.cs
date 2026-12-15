@@ -1,15 +1,21 @@
 using EuFuiEncontrado.Mvc.Models;
+using EuFuiEncontrado.Mvc.Services.Guide;
 
 namespace EuFuiEncontrado.Mvc.ViewModels.Guide;
 
 public sealed class GuideViewModel
 {
-    public string? SelectedOption { get; set; }
-    public string? ResultTitle { get; set; }
-    public string? ResultMessage { get; set; }
-    public string? ResultQuestionSlug { get; set; }
-    public bool HasResult { get; set; }
-    public string? ExploreQuestionsUrl { get; set; }
-    public IReadOnlyList<Article> RecommendedArticles { get; set; } = [];
-    public IReadOnlyList<GuideOption> Options { get; } = GuideOptions.All;
+    public GuideFlowStep Flow { get; set; } = null!;
+    public string? CurrentStep { get; set; }
+    public string? JourneyId { get; set; }
+    public string? SecondChoiceId { get; set; }
+    public string? ThirdChoiceId { get; set; }
+    public string? SelectedChoiceId { get; set; }
+    public string? ValidationMessage { get; set; }
+
+    public Article? PrimaryArticle { get; set; }
+    public IReadOnlyList<Article> ComplementaryArticles { get; set; } = [];
+
+    public string? WhatsAppUrl { get; set; }
+    public bool HasResult => Flow?.IsComplete == true;
 }
