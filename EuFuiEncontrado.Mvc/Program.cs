@@ -11,9 +11,14 @@ var builder = WebApplication.CreateBuilder(args);
 
 var port = Environment.GetEnvironmentVariable("PORT");
 
-if (!string.IsNullOrEmpty(port))
+Console.WriteLine($"HEROKU PORT: {port ?? "NÃO DEFINIDA"}");
+
+if (int.TryParse(port, out var portNumber))
 {
-    builder.WebHost.UseUrls($"http://0.0.0.0:{port}");
+    builder.WebHost.ConfigureKestrel(options =>
+    {
+        options.ListenAnyIP(portNumber);
+    });
 }
 
 builder.Services.AddControllersWithViews();
