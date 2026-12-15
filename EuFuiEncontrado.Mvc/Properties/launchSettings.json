@@ -4,9 +4,13 @@
       "commandName": "Project",
       "launchBrowser": true,
       "environmentVariables": {
-        "ASPNETCORE_ENVIRONMENT": "Development"
+        "ASPNETCORE_ENVIRONMENT": "Development",
+        "FIRESTORE_PROJECT_ID": "eu-fui-encontrado",
+        "MediaStorage__BucketName": "eu-fui-encontrado-midias",
+        "Admin__Username": "admin",
+        "Admin__PasswordHash": "AQAAAAIAAYagAAAAEB6zBMB0rGxOHd7ra8gZaet/pUWjF80NFQnHXM1GB/mFchtr4NF9c/fO5I6ApXGn5w=="
       },
-      "applicationUrl": "https://localhost:49674;http://localhost:49675"
+      "applicationUrl": "https://localhost:55986;http://localhost:55987"
     }
   }
 }

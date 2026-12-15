@@ -9,6 +9,13 @@ using Microsoft.AspNetCore.Identity;
 
 var builder = WebApplication.CreateBuilder(args);
 
+var port = Environment.GetEnvironmentVariable("PORT");
+
+if (!string.IsNullOrEmpty(port))
+{
+    builder.WebHost.UseUrls($"http://0.0.0.0:{port}");
+}
+
 builder.Services.AddControllersWithViews();
 builder.Services.AddSingleton<MarkdownContentRenderer>();
 builder.Services.AddAntiforgery(options => options.HeaderName = "RequestVerificationToken");
