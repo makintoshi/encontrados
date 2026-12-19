@@ -263,6 +263,22 @@ html{scroll-behavior:smooth}body{margin:0;color:var(--ink);font-family:"DM Sans"
 .admin-theme-no-image { color: #7b858b; font-size: 12px; }
 @media(max-width:560px) { .theme-detail-image { height: 190px; margin: 20px 0 25px; border-radius: 12px; } }
 
-/* Guia adaptativo */
-.guide-progress{margin:38px 0 28px}.guide-progress-label{display:flex;justify-content:space-between;color:#78838a;font-size:11px;font-weight:700;letter-spacing:.12em;margin-bottom:9px}.guide-progress-track{height:5px;border-radius:10px;background:#ece6dc;overflow:hidden}.guide-progress-track span{display:block;height:100%;border-radius:10px;background:#b58d5d;transition:width .2s}.guide-journey-label{font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#9a784d;margin:0 0 12px}.guide-actions{display:flex;align-items:center;gap:12px;flex-wrap:wrap}.button-outline-dark{border:1px solid #cfc4b5;color:#234052;background:transparent}.guide-result-message{white-space:pre-line;color:#52616a;font-size:16px;line-height:1.8}.guide-bible-reference{font-size:13px;color:#98784e;font-weight:700;margin:18px 0 25px}.guide-primary-article{display:grid;gap:10px;padding:23px;border-radius:15px;background:#f4eee5;border:1px solid #e6d8c5;color:#1c3546}.guide-article-kicker{font-size:10px;letter-spacing:.16em;font-weight:800;color:#98784e}.guide-primary-article strong{font:500 26px/1.15 "Playfair Display",Georgia,serif}.guide-primary-article small,.guide-result-list small{font-size:13px;line-height:1.5;color:#687680;font-weight:400}.guide-primary-article>b{font-size:13px;margin-top:5px}.guide-result-list a{gap:16px}.guide-result-list a span{display:grid;gap:5px}.guide-result-list a strong{font-size:14px}.guide-result-list a small{display:block}.guide-welcome{margin-top:35px;padding:25px;border-radius:15px;background:#edf2f3;border:1px solid #dce5e7}.guide-welcome .eyebrow{margin:0 0 12px}.guide-welcome h2{font-size:28px;color:#17364a;margin:0 0 12px}.guide-welcome p:not(.eyebrow){font-size:14px;line-height:1.65;color:#53636c}.button-whatsapp{background:#246b4b;color:#fff;margin-top:8px}.guide-result-footer{margin-top:28px}.guide-content-warning{padding:14px;background:#fff5e8;border-radius:10px;color:#77552e;font-size:14px}.guide-privacy{font-size:12px;color:#7b858b;line-height:1.5;margin-top:22px}
-@media(max-width:560px){.guide-primary-article{padding:18px}.guide-primary-article strong{font-size:23px}.guide-welcome{padding:20px}.guide-actions .button{flex:1;justify-content:center}}
+.admin-notice-success,.admin-notice-error{margin:16px 0;padding:13px 16px;border-radius:8px;font-size:.95rem}.admin-notice-success{background:#eaf3e8;color:#285b35;border:1px solid #c8dfc4}.admin-notice-error{background:#f6e8e3;color:#8a382b;border:1px solid #e8c7bd}.admin-help-text{margin:10px 0 18px;color:#6f6a62;font-size:.9rem}
+
+
+/* Artigos relacionados na página pública do artigo */
+.related-articles { max-width: 1100px; margin: 76px auto 0; padding: 0 22px; }
+.related-articles-heading { margin: 0 auto 24px; text-align: center; }
+.related-articles-heading .eyebrow { margin: 0 0 10px; color: #a77b46; font-size: 11px; font-weight: 700; letter-spacing: .16em; }
+.related-articles-heading h2 { margin: 0; color: var(--navy-deep); font: 500 clamp(28px, 3.5vw, 40px)/1.15 "Playfair Display", Georgia, serif; }
+.related-articles-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
+.related-article-card { display: flex; min-width: 0; overflow: hidden; border: 1px solid #e5ded3; border-radius: 14px; background: #fff; box-shadow: 0 8px 24px rgba(24, 48, 65, .05); transition: transform .2s ease, box-shadow .2s ease; }
+.related-article-card:hover { transform: translateY(-3px); box-shadow: 0 14px 30px rgba(24, 48, 65, .10); }
+.related-article-card-content { display: flex; flex: 1; flex-direction: column; align-items: flex-start; padding: 22px; }
+.related-article-card h3 { margin: 0 0 10px; color: var(--navy-deep); font: 500 23px/1.2 "Playfair Display", Georgia, serif; }
+.related-article-card p { margin: 0 0 20px; color: var(--muted); font-size: 13px; line-height: 1.65; }
+.related-article-link { display: inline-flex; align-items: center; gap: 9px; margin-top: auto; color: var(--navy); font-size: 13px; font-weight: 700; text-decoration: none; }
+.related-article-link span { font-size: 19px; font-weight: 400; transition: transform .2s ease; }
+.related-article-link:hover span { transform: translateX(4px); }
+@media (max-width: 850px) { .related-articles-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 560px) { .related-articles { margin-top: 54px; padding: 0 18px; } .related-articles-grid { grid-template-columns: 1fr; gap: 12px; } .related-article-card-content { padding: 19px; } }

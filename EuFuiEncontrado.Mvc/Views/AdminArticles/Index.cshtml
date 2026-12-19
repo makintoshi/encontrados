@@ -6,6 +6,10 @@
     <header class="admin-page-header">
         <div><p class="eyebrow">PAINEL ADMINISTRATIVO</p><h1>Artigos</h1><p>Gerencie rascunhos, publicações e conteúdos arquivados.</p></div>
         <div class="admin-header-actions">
+            <form asp-controller="AdminCategories" asp-action="AutoFillRelationships" method="post" onsubmit="return confirm('Preencher automaticamente os artigos dos temas e os artigos relacionados? As associações existentes serão preservadas.');">
+                @Html.AntiForgeryToken()
+                <button class="button button-secondary" type="submit">Preencher associações automaticamente</button>
+            </form>
             <a class="button button-secondary" asp-action="Export">Exportar artigos (JSON) <span>↓</span></a>
             <a class="button button-blue" asp-action="Create">Novo artigo <span>＋</span></a>
         </div>

@@ -22,6 +22,19 @@ public class ArticlesController(IArticleRepository articleRepository, MarkdownCo
         var article = await articleRepository.GetPublishedBySlugAsync(slug, cancellationToken);
         if (article is null) return NotFound();
         ViewData["BodyHtml"] = markdownRenderer.ToSafeHtml(article.Body);
+
+        var relatedIds = article.RelatedArticleIds
+            .Where(id => !string.IsNullOrWhiteSpace(id))
+            .Where(id => !string.Equals(id, article.Id, StringComparison.OrdinalIgnoreCase)
+                      && !string.Equals(id, article.Slug, StringComparison.OrdinalIgnoreCase))
+            .Distinct(StringComparer.OrdinalIgnoreCase)
+            .Take(3)
+            .ToList();
+
+        ViewData["RelatedArticles"] = relatedIds.Count == 0
+            ? Array.Empty<EuFuiEncontrado.Mvc.Models.Article>()
+            : await articleRepository.GetPublishedByIdsAsync(relatedIds, cancellationToken);
+
         ViewData["AnalyticsEventType"] = "article_view";
         ViewData["AnalyticsContentId"] = article.Slug;
         ViewData["AnalyticsContentTitle"] = article.Title;

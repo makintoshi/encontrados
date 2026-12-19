@@ -1,7 +1,10 @@
 @model IReadOnlyList<EuFuiEncontrado.Mvc.Models.Category>
 @{ ViewData["Title"] = "Gerenciar temas"; }
 <main class="admin-page">
-<header class="admin-page-header"><div><p class="eyebrow">PAINEL ADMINISTRATIVO</p><h1>Temas</h1><p>Organize os assuntos e associe artigos a cada tema.</p></div><a class="button button-blue" asp-action="Create">Novo tema ＋</a></header>
+<header class="admin-page-header"><div><p class="eyebrow">PAINEL ADMINISTRATIVO</p><h1>Temas</h1><p>Organize os assuntos e associe artigos a cada tema.</p></div><div class="admin-header-actions"><form asp-action="AutoFillRelationships" method="post" onsubmit="return confirm('Preencher automaticamente os artigos dos temas e os artigos relacionados? As associações existentes serão preservadas.');">@Html.AntiForgeryToken()<button class="button button-secondary" type="submit">Preencher associações automaticamente</button></form><a class="button button-blue" asp-action="Create">Novo tema ＋</a></div></header>
+@if (TempData["RelationshipFillMessage"] is string successMessage) { <div class="admin-notice admin-notice-success" role="status">@successMessage</div> }
+@if (TempData["RelationshipFillError"] is string errorMessage) { <div class="admin-notice admin-notice-error" role="alert">@errorMessage</div> }
+<p class="admin-help-text">A ferramenta é provisória e idempotente: preenche associações ausentes, prioriza artigos da mesma coleção e não remove vínculos já cadastrados.</p>
 <partial name="_AdminNavigation" />
 <div class="admin-table-wrap"><table class="admin-table"><thead><tr><th>Tema</th><th>Imagem</th><th>Ordem</th><th>Status</th><th>Ações</th></tr></thead><tbody>
 @foreach (var item in Model) { <tr><td><strong>@item.Name</strong><small>@item.Slug</small></td><td>@if (!string.IsNullOrWhiteSpace(item.CoverImage)) { <img class="admin-theme-thumbnail" src="@item.CoverImage" alt="Imagem de @item.Name" /> } else { <span class="admin-theme-no-image">Sem imagem</span> }</td><td>@item.DisplayOrder</td><td><span class="status-pill status-@item.Status">@item.Status</span></td><td class="admin-actions"><a asp-action="Edit" asp-route-id="@item.Id">Editar / associar artigos</a>

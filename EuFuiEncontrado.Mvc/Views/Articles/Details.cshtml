@@ -19,4 +19,36 @@
     <article class="article-body">
         @Html.Raw(ViewData["BodyHtml"] as string ?? string.Empty)
     </article>
+
+    @{
+        var relatedArticles = ViewData["RelatedArticles"] as IReadOnlyList<EuFuiEncontrado.Mvc.Models.Article>
+            ?? Array.Empty<EuFuiEncontrado.Mvc.Models.Article>();
+    }
+
+    @if (relatedArticles.Count > 0)
+    {
+        <section class="related-articles" aria-labelledby="related-articles-title">
+            <div class="related-articles-heading">
+                <p class="eyebrow">CONTINUE SUA LEITURA</p>
+                <h2 id="related-articles-title">Você também pode gostar destes artigos</h2>
+            </div>
+            <div class="related-articles-grid">
+                @foreach (var relatedArticle in relatedArticles)
+                {
+                    <article class="related-article-card">
+                        <div class="related-article-card-content">
+                            <h3>@relatedArticle.Title</h3>
+                            @if (!string.IsNullOrWhiteSpace(relatedArticle.Summary))
+                            {
+                                <p>@relatedArticle.Summary</p>
+                            }
+                            <a asp-controller="Articles" asp-action="Details" asp-route-slug="@relatedArticle.Slug" class="related-article-link">
+                                Ler artigo <span aria-hidden="true">→</span>
+                            </a>
+                        </div>
+                    </article>
+                }
+            </div>
+        </section>
+    }
 </main>
