@@ -1,0 +1,48 @@
+{
+  "version": 1,
+  "format": "WebP",
+  "assets": [
+    {
+      "file": "jesus-convite.webp",
+      "title": "Jesus e convite",
+      "suggestedUsage": "Resultados sobre conhecer Jesus, fé e nova caminhada.",
+      "width": 1402,
+      "height": 1122
+    },
+    {
+      "file": "cruz.webp",
+      "title": "Cruz e sacrifício",
+      "suggestedUsage": "Resultados sobre o amor de Deus, perdão e sacrifício de Jesus.",
+      "width": 1402,
+      "height": 1122
+    },
+    {
+      "file": "ressurreicao.webp",
+      "title": "Ressurreição",
+      "suggestedUsage": "Resultados sobre a ressurreição e esperança cristã.",
+      "width": 1402,
+      "height": 1122
+    },
+    {
+      "file": "comunhao.webp",
+      "title": "Comunhão",
+      "suggestedUsage": "Resultados sobre acolhimento, igreja e pertencimento.",
+      "width": 1402,
+      "height": 1122
+    },
+    {
+      "file": "biblia.webp",
+      "title": "Bíblia e Palavra",
+      "suggestedUsage": "Resultados sobre leitura bíblica e crescimento espiritual.",
+      "width": 1600,
+      "height": 900
+    },
+    {
+      "file": "esperanca.webp",
+      "title": "Esperança e recomeço",
+      "suggestedUsage": "Resultados sobre descanso, acolhimento e esperança.",
+      "width": 1536,
+      "height": 1024
+    }
+  ]
+}

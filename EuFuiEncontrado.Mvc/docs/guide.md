@@ -28,3 +28,13 @@ Os slugs acima correspondem aos conteúdos cadastrados no Firestore no momento d
 - O formulário usa antiforgery token.
 - As respostas não são persistidas.
 - Não adicionar analytics de respostas individuais sem uma decisão explícita de privacidade e consentimento.
+
+
+## Resultados personalizados e Analytics
+
+- Os 80 resultados aprovados ficam em `docs/guide-results.json`.
+- Cada resultado é identificado pela combinação `journeyId + secondChoiceId + thirdChoiceId`, evitando colisões de respostas repetidas.
+- O conteúdo de cada resultado inclui título, mensagem, referência bíblica e próximo passo.
+- O visitante recebe um artigo principal e até dois complementares, somente publicados.
+- Analytics do guia é coletado apenas após consentimento: `guide_journey_selected`, `guide_second_choice` e `guide_result`.
+- O painel `/admin/analytics` agrega jornadas, necessidades, resultados e etapas do funil. As respostas não são vinculadas a nome, telefone ou cadastro.

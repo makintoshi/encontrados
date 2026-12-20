@@ -282,3 +282,29 @@ html{scroll-behavior:smooth}body{margin:0;color:var(--ink);font-family:"DM Sans"
 .related-article-link:hover span { transform: translateX(4px); }
 @media (max-width: 850px) { .related-articles-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 560px) { .related-articles { margin-top: 54px; padding: 0 18px; } .related-articles-grid { grid-template-columns: 1fr; gap: 12px; } .related-article-card-content { padding: 19px; } }
+
+.guide-next-step{margin:24px 0;padding:20px 22px;border-left:3px solid var(--gold,#c89b52);background:#f7f3ec;border-radius:0 12px 12px 0}
+.guide-next-step h2{font-size:20px;margin:0 0 8px;color:var(--navy-deep)}
+.guide-next-step p{margin:0;line-height:1.65;color:var(--text,#343434)}
+
+
+/* Imagem editorial dos resultados personalizados da jornada */
+.guide-result-hero{position:relative;width:100%;aspect-ratio:16/9;overflow:hidden;border-radius:16px;margin:0 0 26px;background:#e9e1d4}
+.guide-result-hero img{display:block;width:100%;height:100%;object-fit:cover;object-position:center 48%}
+.guide-results>.eyebrow{margin-bottom:10px}
+.guide-results>h1{margin-top:0}
+.guide-result-message{color:var(--text,#343434);font-size:16px;line-height:1.85;white-space:pre-line}
+.guide-bible-reference{margin:20px 0;padding:16px 19px;border-left:3px solid var(--gold,#c89b52);background:#f8f5ef;border-radius:0 10px 10px 0;color:var(--navy-deep)!important;font-weight:600}
+@media(max-width:560px){.guide-result-hero{aspect-ratio:4/3;border-radius:12px;margin-bottom:21px}.guide-result-message{font-size:15px;line-height:1.75}}
+
+/* Sobre o projeto no rodapé */
+.footer-about{max-width:560px}
+.footer-about h2{font-size:22px;line-height:1.2;color:#fff;margin:0 0 9px}
+.footer-about p{font-size:13px;line-height:1.65;color:#e0e7eb;margin:0 0 8px}
+.footer-about a{color:#ead0a8;text-decoration:underline;text-underline-offset:3px}
+.footer-about a:hover{color:#fff}
+@media(max-width:700px){
+    .footer-main{grid-template-columns:1fr;gap:14px}
+    .footer-about{max-width:none}
+    .footer-main nav{grid-template-columns:1fr 1fr}
+}

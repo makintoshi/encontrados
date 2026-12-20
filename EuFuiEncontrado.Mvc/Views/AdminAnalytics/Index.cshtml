@@ -73,6 +73,64 @@
 
     <section class="analytics-grid">
         <article class="analytics-card">
+            <h2>Jornadas mais escolhidas</h2>
+            <p class="analytics-empty">Inícios registrados após consentimento.</p>
+            @if (Model.TopGuideJourneys.Count > 0)
+            {
+                @foreach (var item in Model.TopGuideJourneys)
+                {
+                    <div class="analytics-rank-row"><span>@item.Label</span><strong>@item.Count</strong></div>
+                }
+            }
+            else { <p class="analytics-empty">Ainda não há escolhas registradas.</p> }
+        </article>
+        <article class="analytics-card">
+            <h2>Necessidades mais selecionadas</h2>
+            @if (Model.TopGuideNeeds.Count > 0)
+            {
+                @foreach (var item in Model.TopGuideNeeds)
+                {
+                    <div class="analytics-rank-row"><span>@item.Label</span><strong>@item.Count</strong></div>
+                }
+            }
+            else { <p class="analytics-empty">Ainda não há respostas registradas.</p> }
+        </article>
+    </section>
+
+    <section class="analytics-grid">
+        <article class="analytics-card">
+            <h2>Resultados apresentados</h2>
+            @if (Model.TopGuideResults.Count > 0)
+            {
+                @foreach (var item in Model.TopGuideResults)
+                {
+                    <div class="analytics-rank-row"><span>@item.Label</span><strong>@item.Count</strong></div>
+                }
+            }
+            else { <p class="analytics-empty">Ainda não há resultados registrados.</p> }
+        </article>
+        <article class="analytics-card">
+            <h2>Necessidades específicas</h2>
+            @if (Model.TopGuideThirdChoices.Count > 0)
+            {
+                @foreach (var item in Model.TopGuideThirdChoices)
+                {
+                    <div class="analytics-rank-row"><span>@item.Label</span><strong>@item.Count</strong></div>
+                }
+            }
+            else { <p class="analytics-empty">Ainda não há respostas finais registradas.</p> }
+        </article>
+        <article class="analytics-card">
+            <h2>Funil do guia</h2>
+            <div class="analytics-rank-row"><span>Jornadas iniciadas</span><strong>@Model.GuideJourneyStarts</strong></div>
+            <div class="analytics-rank-row"><span>Segundas respostas</span><strong>@Model.GuideSecondAnswers</strong></div>
+            <div class="analytics-rank-row"><span>Resultados alcançados</span><strong>@Model.GuideResults</strong></div>
+            <div class="analytics-rank-row"><span>Cliques no WhatsApp (site)</span><strong>@Model.WhatsAppClicks</strong></div>
+        </article>
+    </section>
+
+    <section class="analytics-grid">
+        <article class="analytics-card">
             <h2>Artigos mais lidos</h2>
             @if (Model.TopArticles.Count > 0)
             {

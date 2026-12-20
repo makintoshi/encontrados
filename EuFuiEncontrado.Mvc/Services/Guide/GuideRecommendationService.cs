@@ -7,17 +7,18 @@ public sealed record GuideRecommendedContent(Article? PrimaryArticle, IReadOnlyL
 
 public interface IGuideRecommendationService
 {
-    Task<GuideRecommendedContent> GetAsync(string journeyId, string thirdChoiceId, CancellationToken cancellationToken = default);
+    Task<GuideRecommendedContent> GetAsync(string journeyId, string secondChoiceId, string thirdChoiceId, CancellationToken cancellationToken = default);
 }
 
 public sealed class GuideRecommendationService(IArticleRepository articleRepository) : IGuideRecommendationService
 {
     public async Task<GuideRecommendedContent> GetAsync(
         string journeyId,
+        string secondChoiceId,
         string thirdChoiceId,
         CancellationToken cancellationToken = default)
     {
-        if (!GuideRecommendationCatalog.TryGet(journeyId, thirdChoiceId, out var recommendation))
+        if (!GuideRecommendationCatalog.TryGet(journeyId, secondChoiceId, thirdChoiceId, out var recommendation))
             return new GuideRecommendedContent(null, []);
 
         var ids = new[] { recommendation.PrimaryArticleId }

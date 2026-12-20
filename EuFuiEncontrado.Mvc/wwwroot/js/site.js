@@ -198,7 +198,7 @@ document.addEventListener("click", async (event) => {
         } catch { return null; }
     };
 
-    const sendEvent = (eventType, contentId, contentTitle) => {
+    const sendEvent = (eventType, contentId, contentTitle, guide = null) => {
         const visitorId = getVisitorId();
         if (!visitorId) return;
         const payload = {
@@ -209,7 +209,10 @@ document.addEventListener("click", async (event) => {
             contentId: contentId || null,
             contentTitle: contentTitle || null,
             referrerHost: referrerHost(),
-            deviceType: classifyDevice()
+            deviceType: classifyDevice(),
+            journeyId: guide?.journeyId || null,
+            secondChoiceId: guide?.secondChoiceId || null,
+            thirdChoiceId: guide?.thirdChoiceId || null
         };
         try {
             fetch("/analytics/event", {
@@ -253,6 +256,38 @@ document.addEventListener("click", async (event) => {
         try { localStorage.removeItem(consentKey); } catch {}
         if (banner) banner.hidden = false;
     });
+
+    document.querySelectorAll("form[data-guide-auto-submit]").forEach(form => {
+        form.addEventListener("submit", () => {
+            if (getConsent() !== "accepted") return;
+            const selected = form.querySelector('input[name="SelectedChoiceId"]:checked');
+            if (!selected) return;
+            const step = form.dataset.guideStep || form.querySelector('input[name="CurrentStep"]')?.value;
+            if (step === "entry") {
+                sendEvent("guide_journey_selected", null, null, { journeyId: selected.value });
+            } else if (step === "second") {
+                sendEvent("guide_second_choice", null, null, {
+                    journeyId: form.dataset.journeyId,
+                    secondChoiceId: selected.value
+                });
+            } else if (step === "third") {
+                sendEvent("guide_third_choice", null, null, {
+                    journeyId: form.dataset.journeyId,
+                    secondChoiceId: form.dataset.secondChoiceId,
+                    thirdChoiceId: selected.value
+                });
+            }
+        });
+    });
+
+    const resultElement = document.querySelector("[data-guide-result]");
+    if (resultElement && getConsent() === "accepted") {
+        sendEvent("guide_result", null, null, {
+            journeyId: resultElement.dataset.journeyId,
+            secondChoiceId: resultElement.dataset.secondChoiceId,
+            thirdChoiceId: resultElement.dataset.thirdChoiceId
+        });
+    }
 
     document.querySelectorAll('a[href*="wa.me"], a.whatsapp-button').forEach(link => {
         link.addEventListener("click", () => {

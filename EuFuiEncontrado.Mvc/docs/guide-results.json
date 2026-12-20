@@ -1,0 +1,802 @@
+[
+  {
+    "journeyId": "conhecer-jesus",
+    "secondChoiceId": "identidade",
+    "thirdChoiceId": "filho-de-deus",
+    "question": "O que significa Jesus ser o Filho de Deus?",
+    "title": "Jesus é muito mais do que uma figura da história.",
+    "message": "Talvez você já tenha ouvido falar de Jesus muitas vezes, mas ainda se pergunte quem Ele realmente é. A Bíblia apresenta Jesus como o Filho de Deus, aquele que veio ao mundo para revelar quem Deus é e nos mostrar o caminho até Ele.\n\nConhecer Jesus é descobrir que Deus não permaneceu distante da humanidade. Ele veio ao nosso encontro, demonstrou seu amor e nos convidou a viver um relacionamento com Ele.",
+    "bibleReference": "“Quem me vê a mim vê o Pai.” — João 14:9",
+    "nextStep": "Comece conhecendo a história de Jesus e observando o que suas palavras e atitudes revelam sobre Deus."
+  },
+  {
+    "journeyId": "conhecer-jesus",
+    "secondChoiceId": "identidade",
+    "thirdChoiceId": "apenas-homem",
+    "question": "Jesus era apenas um homem?",
+    "title": "Afinal, quem foi Jesus?",
+    "message": "Jesus viveu como homem, sentiu fome, cansaço, tristeza e alegria. Mas a Bíblia ensina que sua identidade vai muito além de sua humanidade: Ele é o Filho de Deus.\n\nEssa é uma das perguntas mais importantes da fé cristã. Afinal, se Jesus fosse apenas um grande mestre, seus ensinamentos seriam importantes. Mas, se Ele é quem afirmou ser, conhecê-lo pode transformar completamente a maneira como enxergamos a vida.\n\nVocê não precisa aceitar respostas sem antes conhecer sua história. Pode começar examinando o que Jesus disse e fez.",
+    "bibleReference": "“No princípio era o Verbo, e o Verbo estava com Deus, e o Verbo era Deus.” — João 1:1",
+    "nextStep": "Conheça a vida de Jesus nos Evangelhos e descubra por que seus seguidores reconheceram nele muito mais do que um mestre."
+  },
+  {
+    "journeyId": "conhecer-jesus",
+    "secondChoiceId": "identidade",
+    "thirdChoiceId": "vidas-transformadas",
+    "question": "Por que tantas pessoas tiveram suas vidas transformadas por Jesus?",
+    "title": "O encontro com Jesus pode mudar uma história.",
+    "message": "Ao longo dos Evangelhos, encontramos pessoas que tiveram suas vidas profundamente transformadas depois de conhecer Jesus. Pessoas rejeitadas foram acolhidas, pessoas culpadas encontraram perdão e pessoas sem esperança descobriram uma nova possibilidade de vida.\n\nJesus não oferecia apenas palavras bonitas. Ele demonstrava o amor de Deus por meio de suas atitudes e convidava as pessoas a uma nova maneira de viver.\n\nTalvez seja por isso que tantas pessoas continuam falando sobre Ele até hoje: porque conhecer Jesus não é apenas aprender sobre alguém que viveu no passado, mas descobrir alguém que continua sendo central para a fé cristã.",
+    "bibleReference": "“Assim que, se alguém está em Cristo, nova criatura é.” — 2 Coríntios 5:17",
+    "nextStep": "Descubra o que significa seguir Jesus e como esse relacionamento pode fazer parte da sua história."
+  },
+  {
+    "journeyId": "conhecer-jesus",
+    "secondChoiceId": "historia-ensinos",
+    "thirdChoiceId": "vida-terra",
+    "question": "Como foi a vida de Jesus aqui na Terra?",
+    "title": "Uma história que merece ser conhecida.",
+    "message": "Jesus nasceu em circunstâncias simples, cresceu, caminhou entre as pessoas e dedicou sua vida a anunciar o Reino de Deus. Ele se aproximou dos esquecidos, acolheu os rejeitados, ensinou sobre o amor e demonstrou compaixão por quem sofria.\n\nSua história não foi marcada por riqueza ou poder humano, mas por serviço, humildade e amor.\n\nConhecer a trajetória de Jesus é perceber como Ele tratava as pessoas e compreender por que sua vida continua sendo tão importante para milhões de pessoas.",
+    "bibleReference": "“Porque o Filho do Homem também não veio para ser servido, mas para servir.” — Marcos 10:45",
+    "nextStep": "Leia um dos Evangelhos e acompanhe os acontecimentos da vida de Jesus."
+  },
+  {
+    "journeyId": "conhecer-jesus",
+    "secondChoiceId": "historia-ensinos",
+    "thirdChoiceId": "ensinamentos",
+    "question": "O que Jesus ensinava sobre Deus e sobre nós?",
+    "title": "Os ensinamentos de Jesus revelam o coração de Deus.",
+    "message": "Jesus ensinou que Deus é Pai, que devemos amar a Deus acima de todas as coisas e amar o próximo como a nós mesmos. Ele falou sobre perdão, humildade, misericórdia, justiça e uma vida que vai além das aparências.\n\nSeus ensinamentos também nos convidam a olhar para dentro de nós, reconhecer nossas limitações e compreender que precisamos de Deus.\n\nMais do que transmitir regras, Jesus mostrou um caminho de relacionamento com Deus e de amor pelas pessoas.",
+    "bibleReference": "“Amarás o Senhor teu Deus de todo o teu coração [...] e o teu próximo como a ti mesmo.” — Mateus 22:37-39",
+    "nextStep": "Conheça os ensinamentos de Jesus e descubra como colocá-los em prática no cotidiano."
+  },
+  {
+    "journeyId": "conhecer-jesus",
+    "secondChoiceId": "historia-ensinos",
+    "thirdChoiceId": "milagres",
+    "question": "Quais milagres Jesus realizou?",
+    "title": "Os milagres de Jesus revelam seu poder e sua compaixão.",
+    "message": "Jesus curou enfermos, deu visão aos cegos, alimentou multidões e realizou sinais extraordinários. Mas seus milagres não eram apenas demonstrações de poder: revelavam sua compaixão pelas pessoas e apontavam para quem Ele era.\n\nAo observar esses acontecimentos, podemos perceber que Jesus se importava com as necessidades humanas e demonstrava a presença e o poder de Deus.\n\nOs milagres também nos convidam a refletir sobre a identidade de Jesus e a mensagem que Ele veio anunciar.",
+    "bibleReference": "“Jesus Cristo é o mesmo ontem, e hoje, e eternamente.” — Hebreus 13:8",
+    "nextStep": "Conheça alguns dos milagres narrados nos Evangelhos e descubra o que eles revelam sobre Jesus."
+  },
+  {
+    "journeyId": "conhecer-jesus",
+    "secondChoiceId": "morte-ressurreicao",
+    "thirdChoiceId": "por-que-morreu",
+    "question": "Por que Jesus precisou morrer?",
+    "title": "A cruz revela a profundidade do amor de Deus.",
+    "message": "A morte de Jesus não foi um acontecimento sem propósito. Segundo a mensagem cristã, Ele entregou sua vida por amor à humanidade, oferecendo o caminho para a reconciliação entre Deus e as pessoas.\n\nA Bíblia ensina que o pecado nos separa de Deus, mas que, por meio de Jesus, podemos receber perdão e uma nova vida.\n\nA cruz nos mostra a seriedade do pecado, mas também revela algo extraordinário: o quanto Deus nos ama.",
+    "bibleReference": "“Mas Deus prova o seu amor para conosco em que Cristo morreu por nós, sendo nós ainda pecadores.” — Romanos 5:8",
+    "nextStep": "Descubra o que a morte e a ressurreição de Jesus significam dentro da mensagem do Evangelho."
+  },
+  {
+    "journeyId": "conhecer-jesus",
+    "secondChoiceId": "morte-ressurreicao",
+    "thirdChoiceId": "morreu-pecados",
+    "question": "O que significa dizer que Jesus morreu pelos nossos pecados?",
+    "title": "Você pode encontrar perdão e reconciliação com Deus.",
+    "message": "Quando a Bíblia diz que Jesus morreu pelos nossos pecados, está falando sobre o amor de Deus e sobre o que Jesus fez para nos reconciliar com Ele.\n\nPecado não é apenas cometer erros: é também a realidade de uma humanidade que se afastou de Deus. Por isso, não conseguimos resolver essa separação apenas com nossos próprios esforços.\n\nJesus se entregou por nós para que pudéssemos receber perdão e nos aproximar de Deus. Sua morte não significa que nossos erros não importam, mas que o amor e a graça de Deus são maiores do que eles.",
+    "bibleReference": "“Levando ele mesmo em seu corpo os nossos pecados sobre o madeiro.” — 1 Pedro 2:24",
+    "nextStep": "Conheça o Evangelho e descubra como receber o perdão que Jesus oferece."
+  },
+  {
+    "journeyId": "conhecer-jesus",
+    "secondChoiceId": "morte-ressurreicao",
+    "thirdChoiceId": "ressuscitou",
+    "question": "Jesus realmente ressuscitou?",
+    "title": "A ressurreição está no centro da fé cristã.",
+    "message": "A morte de Jesus na cruz não foi o fim da história. A Bíblia anuncia que, ao terceiro dia, Ele ressuscitou. Essa é uma das declarações mais importantes do cristianismo.\n\nA ressurreição significa que Jesus venceu a morte e que sua mensagem não terminou no túmulo. É por isso que a fé cristã está fundamentada não apenas nos ensinamentos de Jesus, mas também na convicção de que Ele está vivo.\n\nTalvez você tenha dúvidas sobre esse acontecimento. Tudo bem começar investigando e conhecendo os relatos apresentados nos Evangelhos.",
+    "bibleReference": "“Ele não está aqui, porque já ressuscitou, como havia dito.” — Mateus 28:6",
+    "nextStep": "Conheça os relatos bíblicos da ressurreição e entenda por que ela é tão importante para a fé cristã."
+  },
+  {
+    "journeyId": "conhecer-jesus",
+    "secondChoiceId": "transformacao",
+    "thirdChoiceId": "paz",
+    "question": "Como encontrar paz para enfrentar o que estou vivendo?",
+    "title": "Jesus conhece o peso que você carrega.",
+    "message": "Existem momentos em que a vida parece pesada demais. Preocupações, medos e situações difíceis podem ocupar nossos pensamentos e roubar nossa tranquilidade.\n\nJesus fez um convite especial às pessoas cansadas e sobrecarregadas: aproximar-se dele e encontrar descanso.\n\nIsso não significa que todos os problemas desaparecerão imediatamente, mas que você pode encontrar em Deus acolhimento, esperança e força para atravessar o que está vivendo. E, quando necessário, buscar apoio de pessoas de confiança e profissionais também é importante.",
+    "bibleReference": "“Vinde a mim, todos os que estais cansados e oprimidos, e eu vos aliviarei.” — Mateus 11:28",
+    "nextStep": "Conheça o convite de Jesus e descubra como conversar com Deus em meio às suas preocupações."
+  },
+  {
+    "journeyId": "conhecer-jesus",
+    "secondChoiceId": "transformacao",
+    "thirdChoiceId": "perdao",
+    "question": "Como encontrar perdão e uma nova oportunidade?",
+    "title": "Sua história não precisa ser definida pelos seus erros.",
+    "message": "Talvez existam escolhas do passado que ainda pesem sobre você. Talvez você carregue culpa, arrependimento ou a sensação de que não merece uma nova oportunidade.\n\nA mensagem de Jesus nos apresenta um Deus que oferece perdão e nos chama ao arrependimento. Em Cristo, encontramos a possibilidade de recomeçar, não porque nunca erramos, mas porque a graça de Deus nos alcança.\n\nVocê não precisa esconder suas falhas para se aproximar de Deus. Pode chegar a Ele com sinceridade e conhecer o perdão que Jesus oferece.",
+    "bibleReference": "“Se confessarmos os nossos pecados, ele é fiel e justo para nos perdoar.” — 1 João 1:9",
+    "nextStep": "Descubra o que significa aceitar Jesus e receber uma nova vida com Ele."
+  },
+  {
+    "journeyId": "conhecer-jesus",
+    "secondChoiceId": "transformacao",
+    "thirdChoiceId": "direcao",
+    "question": "Como encontrar uma nova direção e propósito para minha vida?",
+    "title": "Existe um caminho novo para descobrir com Jesus.",
+    "message": "Em algum momento, todos nós podemos nos perguntar: para onde estou indo? O que realmente importa? Será que minha vida tem um propósito?\n\nJesus nos convida a viver de uma maneira diferente: não guiados apenas por aquilo que o mundo considera importante, mas por uma vida de relacionamento com Deus, amor ao próximo e propósito.\n\nSeguir Jesus não significa ter todas as respostas imediatamente. Significa começar uma caminhada com Ele, aprendendo a confiar em sua direção a cada passo.",
+    "bibleReference": "“Eu sou o caminho, e a verdade, e a vida.” — João 14:6",
+    "nextStep": "Descubra o que significa seguir Jesus e como conhecer a vontade de Deus para sua vida."
+  },
+  {
+    "journeyId": "conhecer-jesus",
+    "secondChoiceId": "comecar-inicio",
+    "thirdChoiceId": "descobrir-jesus",
+    "question": "Como começar descobrindo quem é Jesus?",
+    "title": "Toda grande descoberta começa com um primeiro passo.",
+    "message": "Talvez você ainda não conheça muito sobre Jesus. Talvez tenha ouvido falar dele na infância, em uma igreja ou por meio de outras pessoas, mas nunca tenha parado para conhecer sua história de verdade.\n\nNão precisa saber tudo para começar. Os Evangelhos apresentam Jesus por meio de suas palavras, atitudes, encontros e ensinamentos.\n\nPermita-se conhecer quem Ele é. Leia, faça perguntas e descubra por que sua vida e sua mensagem continuam transformando tantas pessoas.",
+    "bibleReference": "“Vinde e vede.” — João 1:39",
+    "nextStep": "Comece pelo Evangelho de João e conheça Jesus por meio do relato de sua vida."
+  },
+  {
+    "journeyId": "conhecer-jesus",
+    "secondChoiceId": "comecar-inicio",
+    "thirdChoiceId": "por-que-veio",
+    "question": "Por que Jesus veio ao mundo?",
+    "title": "Deus tomou a iniciativa de vir ao nosso encontro.",
+    "message": "Jesus veio ao mundo com uma missão: revelar o amor de Deus, anunciar o Reino e oferecer salvação à humanidade.\n\nEle não veio apenas para ensinar uma filosofia ou deixar um exemplo de bondade. Veio para buscar e salvar o que estava perdido, tornando possível a reconciliação entre Deus e as pessoas.\n\nA história de Jesus nos mostra que Deus não ficou indiferente à nossa condição. Ele se aproximou de nós por meio de seu Filho.",
+    "bibleReference": "“Porque o Filho do Homem veio buscar e salvar o que se havia perdido.” — Lucas 19:10",
+    "nextStep": "Descubra o que é o Evangelho e compreenda a missão de Jesus."
+  },
+  {
+    "journeyId": "conhecer-jesus",
+    "secondChoiceId": "comecar-inicio",
+    "thirdChoiceId": "seguir-jesus",
+    "question": "O que significa seguir Jesus?",
+    "title": "Seguir Jesus é começar uma nova caminhada.",
+    "message": "Seguir Jesus é mais do que frequentar uma igreja ou conhecer histórias da Bíblia. É decidir caminhar com Ele, confiar em seus ensinamentos e permitir que sua maneira de viver transforme nossas escolhas e atitudes.\n\nEssa caminhada envolve aprendizado, crescimento, comunhão com outras pessoas e disposição para viver cada vez mais de acordo com a vontade de Deus.\n\nVocê não precisa ter tudo resolvido para começar. O convite de Jesus é para caminhar com Ele, um passo de cada vez.",
+    "bibleReference": "“Se alguém quer vir após mim, negue-se a si mesmo, e tome cada dia a sua cruz, e siga-me.” — Lucas 9:23",
+    "nextStep": "Conheça o significado de seguir Jesus e descubra a importância de caminhar em comunhão com outros cristãos."
+  },
+  {
+    "journeyId": "duvidas-deus-biblia",
+    "secondChoiceId": "quem-e-deus",
+    "thirdChoiceId": "como-deus-e",
+    "question": "Como Deus é de verdade?",
+    "title": "Conhecer Deus é descobrir quem Ele realmente é.",
+    "message": "Talvez você tenha uma imagem de Deus formada pelo que ouviu de outras pessoas, por experiências religiosas ou até por situações difíceis que viveu. Mas você já parou para descobrir o que a própria Bíblia revela sobre Ele?\n\nA Bíblia apresenta Deus como Criador, eterno, santo, justo e cheio de amor. Ele não é uma força distante ou alguém que desconhece nossa realidade. É um Deus que deseja se revelar e se relacionar com as pessoas.\n\nConhecer Deus não significa apenas acumular informações sobre Ele, mas descobrir seu caráter e aprender a reconhecê-lo por meio de sua Palavra e de Jesus.",
+    "bibleReference": "“E a vida eterna é esta: que te conheçam, a ti só, por único Deus verdadeiro, e a Jesus Cristo, a quem enviaste.” — João 17:3",
+    "nextStep": "Comece conhecendo a história de Jesus. A vida dele nos revela de maneira especial quem Deus é."
+  },
+  {
+    "journeyId": "duvidas-deus-biblia",
+    "secondChoiceId": "quem-e-deus",
+    "thirdChoiceId": "deus-bom-amoroso",
+    "question": "Como saber se Deus é bom e amoroso?",
+    "title": "O amor de Deus vai além daquilo que conseguimos imaginar.",
+    "message": "Quando olhamos para o sofrimento e para as injustiças do mundo, pode ser difícil compreender como Deus pode ser bom e amoroso. Talvez você também tenha vivido experiências que fizeram essa pergunta surgir em seu coração.\n\nA Bíblia não ignora a dor humana. Mas ela revela um Deus cujo caráter é marcado pelo amor, pela bondade, pela justiça e pela misericórdia.\n\nUma das maiores demonstrações desse amor está em Jesus. Ao olhar para a maneira como Ele acolheu, ensinou, serviu e entregou sua vida, encontramos uma expressão profunda do amor de Deus por nós.",
+    "bibleReference": "“Aquele que não ama não conhece a Deus, porque Deus é amor.” — 1 João 4:8",
+    "nextStep": "Conheça a vida de Jesus e descubra como suas atitudes revelam o caráter de Deus."
+  },
+  {
+    "journeyId": "duvidas-deus-biblia",
+    "secondChoiceId": "quem-e-deus",
+    "thirdChoiceId": "deus-relacionamento",
+    "question": "Como Deus se relaciona com as pessoas?",
+    "title": "Deus não deseja ser apenas conhecido de longe.",
+    "message": "Talvez você imagine Deus como alguém distante, que observa tudo de longe, mas não participa da vida das pessoas.\n\nA Bíblia apresenta uma história diferente: desde o princípio, Deus busca relacionamento com a humanidade. Ele chama pessoas, ouve orações, orienta, corrige e demonstra seu amor.\n\nJesus tornou esse relacionamento ainda mais claro ao nos ensinar a chamar Deus de Pai. Por meio dele, podemos nos aproximar de Deus com confiança e conhecer uma relação que não se resume a rituais ou obrigações religiosas.",
+    "bibleReference": "“Vede quão grande amor nos tem concedido o Pai: que fôssemos chamados filhos de Deus.” — 1 João 3:1",
+    "nextStep": "Descubra como conversar com Deus e começar a desenvolver um relacionamento com Ele."
+  },
+  {
+    "journeyId": "duvidas-deus-biblia",
+    "secondChoiceId": "deus-se-importa",
+    "thirdChoiceId": "conhece-historia",
+    "question": "Será que Deus conhece minha história?",
+    "title": "Sua história não passa despercebida por Deus.",
+    "message": "Existem partes da nossa história que poucas pessoas conhecem. Pensamentos que guardamos, dores que não conseguimos explicar e situações que enfrentamos em silêncio.\n\nMas a Bíblia revela que Deus conhece cada pessoa profundamente. Ele conhece nossos pensamentos, nossas preocupações e até aquilo que não conseguimos colocar em palavras.\n\nIsso significa que você não precisa fingir ser alguém diferente para se aproximar dele. Pode chegar com sinceridade, sabendo que sua vida é conhecida por Deus.",
+    "bibleReference": "“Senhor, tu me sondaste e me conheces.” — Salmo 139:1",
+    "nextStep": "Conheça mais sobre o cuidado de Deus e descubra como desenvolver um relacionamento com Ele por meio da oração."
+  },
+  {
+    "journeyId": "duvidas-deus-biblia",
+    "secondChoiceId": "deus-se-importa",
+    "thirdChoiceId": "ama-erros",
+    "question": "Será que Deus me ama apesar dos meus erros?",
+    "title": "O amor de Deus não começa quando você se torna perfeito.",
+    "message": "Talvez você carregue erros do passado, escolhas das quais se arrepende ou a sensação de que precisa mudar completamente antes de se aproximar de Deus.\n\nMas a mensagem do Evangelho nos mostra justamente o contrário: Deus demonstrou seu amor por nós quando ainda éramos pecadores.\n\nIsso não significa que nossos erros não tenham importância. Significa que não precisamos conquistar o amor de Deus por meio de nossos méritos. Em Jesus, encontramos perdão, graça e o convite para uma vida transformada.\n\nVocê pode se aproximar de Deus com sinceridade, reconhecer suas falhas e descobrir o recomeço que Ele oferece.",
+    "bibleReference": "“Mas Deus prova o seu amor para conosco em que Cristo morreu por nós, sendo nós ainda pecadores.” — Romanos 5:8",
+    "nextStep": "Descubra o que significa aceitar Jesus e receber o perdão que Ele oferece."
+  },
+  {
+    "journeyId": "duvidas-deus-biblia",
+    "secondChoiceId": "deus-se-importa",
+    "thirdChoiceId": "perceber-cuidado",
+    "question": "Como perceber o cuidado de Deus na minha vida?",
+    "title": "O cuidado de Deus pode ser percebido de muitas maneiras.",
+    "message": "Nem sempre conseguimos identificar o cuidado de Deus, principalmente quando estamos enfrentando dificuldades ou esperando respostas que parecem demorar.\n\nA Bíblia nos ensina que Deus se importa conosco e nos convida a confiar nele. Seu cuidado não significa que nunca enfrentaremos problemas, mas que não precisamos atravessar a vida acreditando que estamos abandonados.\n\nPodemos aprender a reconhecer sua presença por meio da Palavra, da oração, da comunhão com outras pessoas e das maneiras pelas quais Ele nos sustenta em nossa caminhada.",
+    "bibleReference": "“Lançando sobre ele toda a vossa ansiedade, porque ele tem cuidado de vós.” — 1 Pedro 5:7",
+    "nextStep": "Aprenda a conversar com Deus e a entregar a Ele suas preocupações."
+  },
+  {
+    "journeyId": "duvidas-deus-biblia",
+    "secondChoiceId": "sofrimento",
+    "thirdChoiceId": "pessoas-boas-sofrem",
+    "question": "Por que Deus permite que pessoas boas sofram?",
+    "title": "Deus não é indiferente à dor humana.",
+    "message": "Essa é uma das perguntas mais difíceis que alguém pode fazer. Quando vemos pessoas boas sofrendo, famílias enfrentando perdas e situações que parecem injustas, é natural questionar por que Deus permite tudo isso.\n\nA Bíblia não oferece uma explicação simples para cada sofrimento. Ela mostra que vivemos em um mundo marcado pelo pecado, pela injustiça e por consequências dolorosas. Também apresenta personagens de fé que enfrentaram sofrimento e fizeram perguntas difíceis a Deus.\n\nMas existe algo importante: Deus não é indiferente à nossa dor. Em Jesus, vemos alguém que chorou, sentiu tristeza e se aproximou de pessoas que sofriam.\n\nVocê pode levar suas perguntas a Deus sem precisar esconder sua dor.",
+    "bibleReference": "“Perto está o Senhor dos que têm o coração quebrantado.” — Salmo 34:18",
+    "nextStep": "Descubra como a Bíblia fala sobre o sofrimento e onde podemos encontrar esperança mesmo em meio às dificuldades."
+  },
+  {
+    "journeyId": "duvidas-deus-biblia",
+    "secondChoiceId": "sofrimento",
+    "thirdChoiceId": "injusticas",
+    "question": "Por que existem tantas injustiças no mundo?",
+    "title": "O desejo por justiça também faz parte da busca por Deus.",
+    "message": "Quando presenciamos violência, corrupção, desigualdade e pessoas inocentes sendo prejudicadas, é natural sentir indignação e perguntar por que essas coisas acontecem.\n\nA Bíblia reconhece a realidade da injustiça e mostra que Deus não aprova o mal. Desde o Antigo Testamento, encontramos sua preocupação com os oprimidos e seu chamado para que seu povo pratique a justiça e a misericórdia.\n\nJesus também ensinou a amar o próximo, cuidar dos vulneráveis e não permanecer indiferente diante da dor alheia.\n\nAinda que nem todas as nossas perguntas encontrem respostas imediatas, a fé cristã nos aponta para um Deus justo e para a esperança de que o mal não terá a palavra final.",
+    "bibleReference": "“Ele te declarou, ó homem, o que é bom; e que é o que o Senhor pede de ti, senão que pratiques a justiça, e ames a beneficência, e andes humildemente com o teu Deus?” — Miqueias 6:8",
+    "nextStep": "Conheça o caráter de Deus e descubra como Jesus nos ensina a viver de maneira justa e amorosa."
+  },
+  {
+    "journeyId": "duvidas-deus-biblia",
+    "secondChoiceId": "sofrimento",
+    "thirdChoiceId": "esperanca-sofrimento",
+    "question": "Como encontrar esperança em meio ao sofrimento?",
+    "title": "O sofrimento não precisa ser o fim da sua esperança.",
+    "message": "Quando enfrentamos situações difíceis, pode parecer que nada vai mudar. A dor ocupa nossos pensamentos e o futuro parece incerto.\n\nA Bíblia não promete uma vida sem dificuldades, mas apresenta uma esperança que não depende de circunstâncias perfeitas. Em Jesus, encontramos a promessa de vida, restauração e a certeza de que Deus não nos abandona.\n\nA ressurreição de Jesus é o fundamento dessa esperança: ela anuncia que a morte e o sofrimento não terão a palavra final.\n\nVocê não precisa negar o que está sentindo para ter esperança. Pode reconhecer sua dor e, ao mesmo tempo, descobrir que existe algo maior sustentando a fé cristã.",
+    "bibleReference": "“Bendito seja o Deus e Pai de nosso Senhor Jesus Cristo, que [...] nos gerou de novo para uma viva esperança, pela ressurreição de Jesus Cristo dentre os mortos.” — 1 Pedro 1:3",
+    "nextStep": "Conheça a esperança anunciada pelo Evangelho e descubra por que a ressurreição de Jesus é tão importante."
+  },
+  {
+    "journeyId": "duvidas-deus-biblia",
+    "secondChoiceId": "biblia-verdadeira",
+    "thirdChoiceId": "como-chegou",
+    "question": "Como a Bíblia foi escrita e chegou até nós?",
+    "title": "A Bíblia tem uma história que vale a pena conhecer.",
+    "message": "Você já se perguntou como um conjunto de escritos produzidos ao longo de tantos séculos chegou até nós reunido em um único livro?\n\nA Bíblia foi escrita por diferentes autores, em diferentes épocas e contextos históricos. Seus textos foram preservados, reunidos e transmitidos ao longo das gerações. Ela é composta por duas grandes partes: o Antigo e o Novo Testamento.\n\nConhecer essa história nos ajuda a compreender melhor a formação da Bíblia, seus diferentes livros e a maneira como sua mensagem chegou até nossos dias.\n\nNão é preciso ter todas as respostas para começar a investigar. Conhecer a história da Bíblia pode ser um passo importante para uma leitura mais consciente.",
+    "bibleReference": "“Toda a Escritura é divinamente inspirada e proveitosa para ensinar, para redarguir, para corrigir, para instruir em justiça.” — 2 Timóteo 3:16",
+    "nextStep": "Conheça como a Bíblia foi escrita, preservada e transmitida ao longo da história."
+  },
+  {
+    "journeyId": "duvidas-deus-biblia",
+    "secondChoiceId": "biblia-verdadeira",
+    "thirdChoiceId": "confiar-biblia",
+    "question": "Por que podemos confiar no que a Bíblia ensina?",
+    "title": "A fé também pode caminhar junto com perguntas sinceras.",
+    "message": "Talvez você já tenha ouvido alguém dizer que a Bíblia é apenas um livro antigo ou que não podemos confiar no que está escrito nela.\n\nÉ legítimo querer compreender por que os cristãos consideram a Bíblia uma referência para sua fé. Podemos investigar sua formação, conhecer os manuscritos, observar seu contexto histórico e compreender sua mensagem.\n\nA confiança cristã na Bíblia não precisa ser construída sobre a ausência de perguntas, mas sobre uma busca sincera por compreender sua origem, seu conteúdo e aquilo que ela revela sobre Deus.",
+    "bibleReference": "“A tua palavra é a verdade.” — João 17:17",
+    "nextStep": "Descubra os motivos pelos quais os cristãos confiam na Bíblia e como sua mensagem aponta para Jesus."
+  },
+  {
+    "journeyId": "duvidas-deus-biblia",
+    "secondChoiceId": "biblia-verdadeira",
+    "thirdChoiceId": "mensagem-central",
+    "question": "Como entender a mensagem central da Bíblia?",
+    "title": "A Bíblia conta uma grande história de amor e redenção.",
+    "message": "A Bíblia possui muitos livros, personagens, acontecimentos, ensinamentos e diferentes estilos de escrita. Por isso, pode parecer difícil compreender como tudo se conecta.\n\nMas existe uma mensagem central que atravessa suas páginas: Deus criou a humanidade, o pecado trouxe separação, e Deus revelou seu plano de redenção por meio de Jesus Cristo.\n\nO Antigo Testamento apresenta a história da criação, do povo de Israel e das promessas de Deus. O Novo Testamento apresenta Jesus, sua missão, sua morte, sua ressurreição e o nascimento da Igreja.\n\nCompreender essa grande história ajuda a interpretar cada passagem dentro de seu contexto e perceber como a Bíblia aponta para Jesus.",
+    "bibleReference": "“Examinai as Escrituras [...] são elas que de mim testificam.” — João 5:39",
+    "nextStep": "Aprenda a interpretar a Bíblia corretamente e descubra como seus diferentes livros se conectam."
+  },
+  {
+    "journeyId": "duvidas-deus-biblia",
+    "secondChoiceId": "relacionamento-deus",
+    "thirdChoiceId": "comecar-relacionamento",
+    "question": "Como começar um relacionamento com Deus?",
+    "title": "Você pode começar a se aproximar de Deus hoje.",
+    "message": "Talvez você tenha vontade de conhecer Deus, mas não saiba exatamente como começar. Talvez imagine que precisa frequentar uma igreja há muito tempo, conhecer muitas passagens bíblicas ou mudar completamente sua vida antes de se aproximar dele.\n\nMas o relacionamento com Deus começa quando respondemos ao seu convite de nos aproximarmos dele por meio de Jesus.\n\nVocê pode começar buscando conhecê-lo, lendo sua Palavra, conversando com Ele em oração e descobrindo o que significa confiar em Jesus.\n\nNão se trata de cumprir uma lista de obrigações religiosas, mas de iniciar uma caminhada de fé.",
+    "bibleReference": "“Chegai-vos a Deus, e ele se chegará a vós.” — Tiago 4:8",
+    "nextStep": "Conheça quem é Jesus e descubra como sua vida nos aproxima de Deus."
+  },
+  {
+    "journeyId": "duvidas-deus-biblia",
+    "secondChoiceId": "relacionamento-deus",
+    "thirdChoiceId": "conversar-deus",
+    "question": "Como conversar com Deus?",
+    "title": "Você não precisa de palavras difíceis para falar com Deus.",
+    "message": "Talvez você pense que orar exige conhecer palavras especiais ou saber exatamente o que dizer. Mas a oração é, antes de tudo, uma oportunidade de se aproximar de Deus com sinceridade.\n\nVocê pode falar com Ele sobre suas alegrias, preocupações, dúvidas, medos e agradecimentos. Pode pedir ajuda, reconhecer seus erros e simplesmente abrir seu coração.\n\nJesus ensinou seus discípulos a orar e mostrou que Deus não deseja uma demonstração religiosa, mas uma relação verdadeira com seus filhos.\n\nSe você não sabe como começar, comece sendo sincero. Deus conhece seu coração.",
+    "bibleReference": "“Não estejais inquietos por coisa alguma; antes, as vossas petições sejam em tudo conhecidas diante de Deus pela oração e súplicas, com ação de graças.” — Filipenses 4:6",
+    "nextStep": "Aprenda a desenvolver uma vida de oração e descubra como cultivar esse relacionamento diariamente."
+  },
+  {
+    "journeyId": "duvidas-deus-biblia",
+    "secondChoiceId": "relacionamento-deus",
+    "thirdChoiceId": "vontade-deus",
+    "question": "Como descobrir o que Deus deseja para minha vida?",
+    "title": "Descobrir a vontade de Deus é aprender a caminhar com Ele.",
+    "message": "Talvez você esteja diante de decisões importantes ou simplesmente queira entender qual caminho seguir. É natural desejar saber o que Deus espera de você.\n\nA Bíblia nos ensina que podemos buscar a vontade de Deus por meio de sua Palavra, da oração e de uma vida que procura obedecer aos seus ensinamentos.\n\nIsso não significa que sempre receberemos respostas imediatas ou sinais extraordinários para cada decisão. Muitas vezes, aprender a discernir a vontade de Deus envolve amadurecimento, sabedoria, comunhão e confiança.\n\nJesus nos mostra o caminho de uma vida alinhada com o Pai. Quanto mais conhecemos seus ensinamentos, mais aprendemos a reconhecer os valores que devem orientar nossas escolhas.",
+    "bibleReference": "“E não vos conformeis com este mundo, mas transformai-vos pela renovação do vosso entendimento, para que experimenteis qual seja a boa, agradável e perfeita vontade de Deus.” — Romanos 12:2",
+    "nextStep": "Descubra como conhecer a vontade de Deus e aprender a reconhecer sua direção por meio da Palavra."
+  },
+  {
+    "journeyId": "momento-dificil",
+    "secondChoiceId": "ansiedade-medo",
+    "thirdChoiceId": "tranquilidade",
+    "question": "Quero encontrar mais tranquilidade para lidar com minhas preocupações.",
+    "title": "Você não precisa carregar todas as preocupações sozinho.",
+    "message": "Às vezes, nossa mente parece não desligar. Pensamos no que pode acontecer, tentamos encontrar soluções para tudo e acabamos vivendo cansados mesmo quando estamos parados.\n\nJesus conhece nossas limitações e nos convida a encontrar descanso nele. Isso não significa que todas as preocupações desaparecerão de uma hora para outra, mas que podemos aprender a entregá-las a Deus, um dia de cada vez.\n\nVocê não precisa resolver tudo hoje. Pode começar falando com Deus sobre aquilo que está tirando sua tranquilidade.",
+    "bibleReference": "“Não estejais inquietos por coisa alguma; antes, as vossas petições sejam em tudo conhecidas diante de Deus.” — Filipenses 4:6",
+    "nextStep": "Descubra como encontrar paz em meio à ansiedade e ao medo e como desenvolver uma vida de oração."
+  },
+  {
+    "journeyId": "momento-dificil",
+    "secondChoiceId": "ansiedade-medo",
+    "thirdChoiceId": "forcas-medo",
+    "question": "Preciso de forças para enfrentar o medo.",
+    "title": "Mesmo quando o medo aparece, você não precisa enfrentá-lo sozinho.",
+    "message": "O medo pode nos paralisar, fazer imaginar os piores cenários e dificultar até mesmo os passos mais simples. Talvez você esteja enfrentando algo que não sabe como resolver ou tenha medo do que o futuro pode trazer.\n\nA Bíblia não ensina que pessoas de fé nunca sentem medo. Ela nos lembra que podemos buscar a presença de Deus justamente quando nos sentimos frágeis.\n\nConfiar em Deus não significa fingir que está tudo bem, mas encontrar nele forças para continuar, mesmo sem ter todas as respostas.",
+    "bibleReference": "“Não temas, porque eu sou contigo; não te assombres, porque eu sou teu Deus.” — Isaías 41:10",
+    "nextStep": "Conheça as promessas de Deus e descubra como desenvolver uma confiança que sustente você nos momentos difíceis."
+  },
+  {
+    "journeyId": "momento-dificil",
+    "secondChoiceId": "ansiedade-medo",
+    "thirdChoiceId": "confiar-incerteza",
+    "question": "Quero aprender a confiar em Deus mesmo sem saber o que vai acontecer.",
+    "title": "Você não precisa conhecer o amanhã para dar o próximo passo.",
+    "message": "Uma das partes mais difíceis da vida é enfrentar situações cujo desfecho não conseguimos prever. Queremos respostas, garantias e a certeza de que tudo vai dar certo.\n\nMas a confiança em Deus não significa ter controle sobre o futuro. Significa aprender a caminhar com Ele mesmo quando não sabemos exatamente o que vem pela frente.\n\nA Bíblia nos convida a entregar nossos caminhos ao Senhor e confiar em sua direção. Isso não elimina nossas responsabilidades, mas nos ensina que não precisamos depender apenas da nossa própria capacidade.",
+    "bibleReference": "“Confia no Senhor de todo o teu coração e não te estribes no teu próprio entendimento.” — Provérbios 3:5",
+    "nextStep": "Descubra como conversar com Deus e como conhecer melhor seu caráter para aprender a confiar nele."
+  },
+  {
+    "journeyId": "momento-dificil",
+    "secondChoiceId": "situacao-dificil",
+    "thirdChoiceId": "entender-sofrimento",
+    "question": "Quero entender por que estou passando por isso.",
+    "title": "Você pode levar suas perguntas a Deus.",
+    "message": "Quando algo doloroso acontece, uma das primeiras perguntas que surgem é: por quê? Por que comigo? Por que Deus permitiu isso? Será que existe algum propósito em tudo o que estou vivendo?\n\nNão queremos oferecer uma explicação simplista para uma dor que talvez seja muito profunda. A Bíblia apresenta pessoas que também questionaram, choraram e buscaram respostas diante de Deus.\n\nNem sempre compreenderemos o motivo de cada situação, mas podemos conhecer um Deus que se aproxima de quem sofre e não trata nossa dor com indiferença.\n\nVocê pode conversar com Ele até mesmo sobre aquilo que não consegue entender.",
+    "bibleReference": "“Perto está o Senhor dos que têm o coração quebrantado.” — Salmo 34:18",
+    "nextStep": "Conheça o que a Bíblia ensina sobre o sofrimento e descubra onde encontrar esperança em meio às dificuldades."
+  },
+  {
+    "journeyId": "momento-dificil",
+    "secondChoiceId": "situacao-dificil",
+    "thirdChoiceId": "forcas-continuar",
+    "question": "Sinto que não tenho forças para continuar enfrentando tudo.",
+    "title": "Você não precisa ser forte o tempo todo.",
+    "message": "Talvez você esteja cansado de tentar, de resolver problemas e de aparentar que consegue lidar com tudo. Existem momentos em que até as tarefas mais simples parecem exigir uma força que já não sabemos de onde tirar.\n\nQuero que você saiba de algo: reconhecer seus limites não é fracassar.\n\nA Bíblia nos mostra que Deus se importa com pessoas cansadas e frágeis. Jesus fez um convite justamente àqueles que estavam sobrecarregados, oferecendo descanso para suas almas.\n\nVocê merece acolhimento e não precisa enfrentar tudo sozinho. Converse com alguém de confiança e, se esse sofrimento estiver afetando sua vida, considere também buscar apoio profissional.",
+    "bibleReference": "“Vinde a mim, todos os que estais cansados e oprimidos, e eu vos aliviarei.” — Mateus 11:28",
+    "nextStep": "Conheça o convite de Jesus e descubra como encontrar esperança e apoio para atravessar este momento."
+  },
+  {
+    "journeyId": "momento-dificil",
+    "secondChoiceId": "situacao-dificil",
+    "thirdChoiceId": "esperanca-situacao",
+    "question": "Preciso encontrar esperança em meio a essa situação.",
+    "title": "Sua situação atual não precisa definir todo o seu futuro.",
+    "message": "Quando estamos no meio de uma dificuldade, pode ser difícil imaginar que as coisas possam mudar. A dor do presente ocupa tanto espaço que parece não existir nada além dela.\n\nMas a esperança apresentada pela Bíblia não depende de termos uma vida sem problemas. Ela está fundamentada em Deus e na promessa de vida que encontramos em Jesus.\n\nA ressurreição de Cristo nos lembra que a morte não teve a palavra final. Por isso, mesmo em meio às situações que não conseguimos resolver, podemos encontrar motivos para continuar caminhando.\n\nVocê não precisa fingir que não dói. Pode reconhecer o que está vivendo e, ainda assim, descobrir que existe esperança.",
+    "bibleReference": "“Porque em esperança somos salvos.” — Romanos 8:24",
+    "nextStep": "Conheça a esperança anunciada pelo Evangelho e descubra por que Jesus pode transformar nossa maneira de enfrentar a vida."
+  },
+  {
+    "journeyId": "momento-dificil",
+    "secondChoiceId": "solidao",
+    "thirdChoiceId": "amado-importante",
+    "question": "Quero sentir que sou amado e importante.",
+    "title": "Sua vida tem valor, e você não é invisível para Deus.",
+    "message": "Talvez você esteja se sentindo esquecido, desvalorizado ou como se sua presença não fizesse diferença na vida de ninguém.\n\nEsses sentimentos podem machucar profundamente, principalmente quando parece que ninguém percebe o que está acontecendo dentro de você.\n\nA Bíblia revela que Deus conhece cada pessoa e demonstra seu amor de maneira pessoal. Jesus se aproximava daqueles que eram ignorados, rejeitados e desprezados pela sociedade.\n\nVocê não precisa provar seu valor para merecer ser amado por Deus. O amor dele é apresentado nas Escrituras como um presente, revelado de maneira especial por meio de Jesus.",
+    "bibleReference": "“Com amor eterno te amei; também com amável benignidade te atraí.” — Jeremias 31:3",
+    "nextStep": "Descubra como Deus demonstra seu cuidado e como conhecer mais profundamente seu amor por meio de Jesus."
+  },
+  {
+    "journeyId": "momento-dificil",
+    "secondChoiceId": "solidao",
+    "thirdChoiceId": "deus-comigo",
+    "question": "Quero descobrir que Deus está comigo.",
+    "title": "Mesmo nos dias difíceis, você pode se aproximar de Deus.",
+    "message": "Existem momentos em que podemos nos sentir completamente sozinhos, mesmo quando estamos cercados de pessoas. Talvez você esteja enfrentando uma situação que ninguém parece compreender.\n\nA Bíblia nos apresenta um Deus que se aproxima de quem o busca e que conhece profundamente nossas necessidades.\n\nIsso não significa que sempre sentiremos sua presença de maneira perceptível ou que as dificuldades desaparecerão imediatamente. Significa que podemos confiar em suas promessas e aprender a caminhar com Ele mesmo nos dias em que tudo parece silencioso.\n\nVocê pode falar com Deus sobre o que está vivendo. Não precisa encontrar palavras perfeitas.",
+    "bibleReference": "“Não te deixarei, nem te desampararei.” — Hebreus 13:5",
+    "nextStep": "Comece conversando com Deus e descubra como desenvolver um relacionamento com Ele por meio da oração."
+  },
+  {
+    "journeyId": "momento-dificil",
+    "secondChoiceId": "solidao",
+    "thirdChoiceId": "pertencer-acolhido",
+    "question": "Quero encontrar um lugar onde possa pertencer e ser acolhido.",
+    "title": "Você não foi feito para caminhar sozinho.",
+    "message": "Todos nós precisamos de relacionamentos verdadeiros, pessoas com quem possamos conversar, compartilhar a vida e encontrar apoio nos momentos difíceis.\n\nTalvez você já tenha se sentido deslocado, rejeitado ou sem encontrar um lugar onde possa ser você mesmo.\n\nJesus demonstrou um cuidado especial com pessoas que eram deixadas de lado. Ele acolhia, ouvia e ensinava que o amor ao próximo deveria fazer parte da vida de seus seguidores.\n\nA igreja, quando vive esse ensinamento, deve ser um lugar de comunhão, cuidado e acolhimento. Você merece encontrar pessoas que caminhem ao seu lado com respeito e amor.",
+    "bibleReference": "“Levai as cargas uns dos outros e assim cumprireis a lei de Cristo.” — Gálatas 6:2",
+    "nextStep": "Descubra por que fazer parte de uma igreja pode ser importante para sua caminhada e como encontrar uma comunidade cristã acolhedora."
+  },
+  {
+    "journeyId": "momento-dificil",
+    "secondChoiceId": "sem-esperanca",
+    "thirdChoiceId": "dias-melhores",
+    "question": "Quero encontrar um motivo para acreditar em dias melhores.",
+    "title": "Ainda existe esperança, mesmo quando hoje parece difícil.",
+    "message": "Talvez você esteja vivendo uma fase em que é difícil fazer planos ou acreditar que algo bom ainda pode acontecer.\n\nQuando as decepções se acumulam, podemos começar a esperar sempre o pior. Mas a mensagem cristã nos apresenta uma esperança que não depende de circunstâncias favoráveis.\n\nEm Jesus, encontramos a promessa de uma vida que vai além das dificuldades deste mundo. Sua ressurreição é a demonstração de que a morte e o sofrimento não terão a palavra final.\n\nNão precisamos saber como tudo vai acontecer para encontrar esperança hoje.",
+    "bibleReference": "“E o Deus de esperança vos encha de todo o gozo e paz em crença.” — Romanos 15:13",
+    "nextStep": "Conheça a ressurreição de Jesus e descubra como o Evangelho apresenta uma esperança que permanece."
+  },
+  {
+    "journeyId": "momento-dificil",
+    "secondChoiceId": "sem-esperanca",
+    "thirdChoiceId": "historia-nao-acabou",
+    "question": "Preciso ter certeza de que minha história não acabou.",
+    "title": "O momento que você está vivendo não resume quem você é.",
+    "message": "Talvez você olhe para sua história e enxergue apenas perdas, erros, frustrações ou oportunidades que parecem ter passado.\n\nMas sua vida não pode ser reduzida aos capítulos mais difíceis que você enfrentou.\n\nA mensagem de Jesus é uma mensagem de graça, perdão e nova vida. Ele nos convida a não permanecer presos ao passado, mas a descobrir o que significa caminhar com Deus.\n\nIsso não apaga o que aconteceu nem garante que tudo será fácil daqui para frente. Mas significa que existe esperança e que você não precisa enfrentar o futuro sem apoio.",
+    "bibleReference": "“Eis que faço novas todas as coisas.” — Apocalipse 21:5",
+    "nextStep": "Conheça o significado de aceitar Jesus e descubra a nova vida que Ele oferece."
+  },
+  {
+    "journeyId": "momento-dificil",
+    "secondChoiceId": "sem-esperanca",
+    "thirdChoiceId": "esperanca-jesus",
+    "question": "Quero conhecer a esperança que existe em Jesus.",
+    "title": "A esperança cristã tem um nome: Jesus.",
+    "message": "Talvez você já tenha ouvido falar sobre esperança, mas ainda não saiba exatamente o que os cristãos querem dizer quando afirmam que Jesus é a esperança do mundo.\n\nO Evangelho anuncia que Jesus veio ao mundo, morreu por nossos pecados e ressuscitou. Por meio dele, podemos receber perdão, reconciliação com Deus e a promessa de vida eterna.\n\nEssa esperança não é apenas uma tentativa de pensar positivo diante das dificuldades. Ela está fundamentada naquilo que Jesus fez e na promessa de que podemos viver um relacionamento com Deus.\n\nVocê pode começar descobrindo essa mensagem por si mesmo.",
+    "bibleReference": "“Cristo em vós, esperança da glória.” — Colossenses 1:27",
+    "nextStep": "Conheça o Evangelho e descubra quem é Jesus e o que sua morte e ressurreição significam."
+  },
+  {
+    "journeyId": "momento-dificil",
+    "secondChoiceId": "nao-estou-bem",
+    "thirdChoiceId": "encontrar-paz",
+    "question": "Gostaria de encontrar paz.",
+    "title": "Existe um convite de Jesus para o seu coração cansado.",
+    "message": "Talvez você esteja procurando um pouco de tranquilidade em meio a pensamentos, problemas e situações que parecem não dar trégua.\n\nA paz que Jesus oferece não depende de uma vida sem dificuldades. Ele mesmo disse aos seus discípulos que, neste mundo, enfrentariam aflições. Ainda assim, os convidou a confiar nele.\n\nPodemos buscar essa paz por meio da oração, da Palavra e de uma caminhada de confiança em Deus. Também podemos receber ajuda de pessoas próximas e profissionais quando a situação exigir.\n\nVocê não precisa enfrentar tudo sozinho nem resolver tudo de uma vez.",
+    "bibleReference": "“Deixo-vos a paz, a minha paz vos dou; não vo-la dou como o mundo a dá.” — João 14:27",
+    "nextStep": "Descubra como encontrar paz em meio à ansiedade e ao medo."
+  },
+  {
+    "journeyId": "momento-dificil",
+    "secondChoiceId": "nao-estou-bem",
+    "thirdChoiceId": "acolhimento",
+    "question": "Preciso de acolhimento e compreensão.",
+    "title": "Você merece ser ouvido com carinho e respeito.",
+    "message": "Às vezes, não precisamos de alguém que tenha uma solução para tudo. Precisamos de alguém disposto a ouvir, compreender e permanecer ao nosso lado sem julgamentos.\n\nTalvez você esteja guardando sentimentos há muito tempo ou tenha dificuldade de encontrar alguém com quem possa conversar de verdade.\n\nJesus demonstrou que as pessoas não são problemas a serem resolvidos, mas vidas que merecem cuidado. Ele se aproximava, ouvia e acolhia aqueles que muitas vezes eram rejeitados.\n\nVocê não precisa esconder o que sente. Procure alguém de confiança e permita-se receber apoio.",
+    "bibleReference": "“Chorai com os que choram.” — Romanos 12:15",
+    "nextStep": "Conheça a importância de encontrar comunhão e acolhimento na caminhada cristã. Nossa equipe também está disponível para conversar com você."
+  },
+  {
+    "journeyId": "momento-dificil",
+    "secondChoiceId": "nao-estou-bem",
+    "thirdChoiceId": "conhecer-esperanca",
+    "question": "Quero conhecer algo que possa trazer esperança.",
+    "title": "Talvez seja hora de descobrir uma esperança diferente.",
+    "message": "Quando estamos vivendo dias difíceis, podemos procurar algo que nos ajude a enxergar a vida de outra maneira.\n\nTalvez você ainda não conheça muito sobre a fé cristã ou nunca tenha considerado conhecer Jesus de verdade.\n\nO Evangelho apresenta uma mensagem de amor e esperança: Deus veio ao encontro da humanidade por meio de Jesus, que morreu e ressuscitou para nos oferecer reconciliação com Ele.\n\nEssa é uma história que vale a pena conhecer, especialmente quando estamos procurando um sentido que vá além das circunstâncias atuais.",
+    "bibleReference": "“Eu vim para que tenham vida e a tenham com abundância.” — João 10:10",
+    "nextStep": "Descubra quem é Jesus e conheça a mensagem do Evangelho."
+  },
+  {
+    "journeyId": "momento-dificil",
+    "secondChoiceId": "nao-estou-bem",
+    "thirdChoiceId": "comecar-algum-lugar",
+    "question": "Não sei. Só gostaria de começar por algum lugar.",
+    "title": "Você não precisa saber por onde começar.",
+    "message": "Talvez esteja difícil até mesmo explicar o que está acontecendo. Você só sabe que não está bem, que alguma coisa precisa mudar ou que gostaria de encontrar algo que trouxesse um pouco de esperança.\n\nTudo bem não ter todas as respostas agora.\n\nVocê não precisa organizar seus sentimentos, encontrar as palavras certas ou saber exatamente o que procura antes de dar um primeiro passo.\n\nA Bíblia nos apresenta Jesus como alguém que acolhia pessoas em suas diferentes histórias e necessidades. Conhecê-lo pode ser o começo de uma descoberta importante.",
+    "bibleReference": "“Vinde a mim, todos os que estais cansados e oprimidos, e eu vos aliviarei.” — Mateus 11:28",
+    "nextStep": "Comece conhecendo quem é Jesus e descubra o que significa ter um relacionamento com Ele."
+  },
+  {
+    "journeyId": "crescer-com-jesus",
+    "secondChoiceId": "oracao",
+    "thirdChoiceId": "comecar-orar",
+    "question": "Como começar a orar e conversar com Deus?",
+    "title": "Você pode conversar com Deus exatamente como está.",
+    "message": "Talvez você queira desenvolver sua vida de oração, mas não saiba como começar. Pode ser que pense que precisa usar palavras bonitas, fazer orações longas ou conhecer uma maneira especial de falar com Deus.\n\nMas a oração é, antes de tudo, relacionamento. É um momento de se aproximar do Pai, compartilhar o que está no coração, agradecer, pedir ajuda e aprender a ouvir sua direção por meio da Palavra.\n\nJesus nos ensinou a orar com sinceridade, sem transformar a oração em uma apresentação para outras pessoas.\n\nComece separando alguns minutos do seu dia. Fale com Deus sobre sua vida, seus sentimentos e aquilo que você deseja entregar a Ele.",
+    "bibleReference": "“Mas tu, quando orares, entra no teu aposento e, fechando a tua porta, ora a teu Pai.” — Mateus 6:6",
+    "nextStep": "Aprenda a desenvolver uma vida de oração e descubra como tornar esse momento parte da sua rotina."
+  },
+  {
+    "journeyId": "crescer-com-jesus",
+    "secondChoiceId": "oracao",
+    "thirdChoiceId": "oracao-constante",
+    "question": "Como manter uma vida de oração constante?",
+    "title": "A oração pode se tornar parte da sua vida diária.",
+    "message": "Você já começou a orar com entusiasmo, mas depois teve dificuldade para manter a constância?\n\nIsso acontece com muitas pessoas. A rotina, o cansaço e as preocupações podem acabar ocupando o espaço que gostaríamos de dedicar a Deus.\n\nDesenvolver uma vida de oração não significa passar horas orando todos os dias ou nunca perder um momento devocional. Significa cultivar um relacionamento com Deus com sinceridade e perseverança.\n\nComece estabelecendo um horário possível, escolha um lugar tranquilo e tenha um momento para conversar com Deus. Com o tempo, você poderá desenvolver uma rotina mais consistente.",
+    "bibleReference": "“Orai sem cessar.” — 1 Tessalonicenses 5:17",
+    "nextStep": "Descubra práticas que podem ajudar você a desenvolver uma vida de oração constante e significativa."
+  },
+  {
+    "journeyId": "crescer-com-jesus",
+    "secondChoiceId": "oracao",
+    "thirdChoiceId": "sem-palavras",
+    "question": "Como orar quando não sei o que dizer?",
+    "title": "Até o silêncio pode fazer parte da sua oração.",
+    "message": "Existem momentos em que queremos conversar com Deus, mas simplesmente não encontramos palavras. Talvez você esteja cansado, confuso ou enfrentando algo que não consegue explicar.\n\nNão pense que precisa encontrar uma frase perfeita para se aproximar de Deus. Ele conhece seu coração e sabe o que você está vivendo.\n\nA Bíblia nos ensina que o Espírito Santo nos ajuda até mesmo em nossas fraquezas. Você pode começar com poucas palavras, agradecer, apresentar suas preocupações ou simplesmente permanecer diante de Deus.\n\nA oração não precisa ser complicada para ser sincera.",
+    "bibleReference": "“E da mesma maneira também o Espírito ajuda as nossas fraquezas; porque não sabemos o que havemos de pedir como convém.” — Romanos 8:26",
+    "nextStep": "Descubra como conversar com Deus e desenvolva uma relação de intimidade com Ele."
+  },
+  {
+    "journeyId": "crescer-com-jesus",
+    "secondChoiceId": "biblia",
+    "thirdChoiceId": "onde-comecar-biblia",
+    "question": "Por onde começar a ler a Bíblia?",
+    "title": "Sua próxima descoberta pode começar em uma página da Bíblia.",
+    "message": "Você deseja conhecer mais a Palavra de Deus, mas talvez não saiba qual livro escolher ou como organizar sua leitura.\n\nUma boa maneira de começar é pelos Evangelhos, especialmente o Evangelho de João. Nele, você encontrará relatos sobre Jesus, seus ensinamentos, seus encontros com as pessoas e o significado de sua missão.\n\nNão tenha pressa para terminar capítulos ou cumprir metas. Leia com atenção, procure compreender o contexto e reflita sobre o que o texto revela sobre Deus.\n\nA Bíblia não é apenas um livro para ser lido, mas uma Palavra que nos ensina a conhecer a Deus e viver segundo sua vontade.",
+    "bibleReference": "“Lâmpada para os meus pés é tua palavra e luz para o meu caminho.” — Salmo 119:105",
+    "nextStep": "Aprenda como começar a ler a Bíblia e desenvolva um plano de leitura que seja possível manter."
+  },
+  {
+    "journeyId": "crescer-com-jesus",
+    "secondChoiceId": "biblia",
+    "thirdChoiceId": "compreender-biblia",
+    "question": "Tenho dificuldade para compreender o que leio na Bíblia.",
+    "title": "Compreender a Bíblia também é uma jornada de aprendizado.",
+    "message": "Talvez você leia um capítulo e termine com mais perguntas do que respostas. Algumas passagens parecem difíceis, outras utilizam expressões antigas e nem sempre é fácil entender o que o autor queria comunicar.\n\nNão desanime. Compreender a Bíblia exige tempo, dedicação e disposição para aprender.\n\nProcure observar quem escreveu o texto, para quem ele foi escrito, qual era o contexto e como aquela passagem se conecta com a mensagem geral das Escrituras.\n\nTambém é muito importante estudar com o apoio de pessoas maduras na fé e de bons materiais bíblicos.",
+    "bibleReference": "“Abre tu os meus olhos, para que veja as maravilhas da tua lei.” — Salmo 119:18",
+    "nextStep": "Aprenda princípios de interpretação bíblica para compreender melhor o significado das passagens que você lê."
+  },
+  {
+    "journeyId": "crescer-com-jesus",
+    "secondChoiceId": "biblia",
+    "thirdChoiceId": "aplicar-palavra",
+    "question": "Quero aprender a aplicar a Palavra no meu dia a dia.",
+    "title": "A Palavra de Deus foi feita para transformar a maneira como vivemos.",
+    "message": "Conhecer a Bíblia é importante, mas Deus também nos chama a colocar seus ensinamentos em prática.\n\nJesus ensinou que ouvir suas palavras e obedecê-las é como construir uma casa sobre a rocha: uma vida fundamentada em algo firme.\n\nIsso significa permitir que a Palavra influencie nossas escolhas, nossos relacionamentos, nossa maneira de tratar as pessoas e nossa postura diante das dificuldades.\n\nNão se trata de nunca errar, mas de permitir que Deus continue trabalhando em nós e transformando nosso caráter.",
+    "bibleReference": "“E sede cumpridores da palavra e não somente ouvintes, enganando-vos com falsos discursos.” — Tiago 1:22",
+    "nextStep": "Descubra o que significa seguir Jesus e como viver seus ensinamentos nas situações do cotidiano."
+  },
+  {
+    "journeyId": "crescer-com-jesus",
+    "secondChoiceId": "ouvir-deus",
+    "thirdChoiceId": "reconhecer-direcao",
+    "question": "Como reconhecer a direção de Deus?",
+    "title": "Aprender a reconhecer a direção de Deus começa por conhecer sua Palavra.",
+    "message": "Talvez você esteja diante de decisões importantes e deseje compreender qual caminho Deus deseja que você siga.\n\nA Bíblia nos ensina que Deus orienta seu povo, mas discernir sua direção exige relacionamento, conhecimento das Escrituras e sabedoria.\n\nPor isso, não devemos depender apenas de sentimentos, coincidências ou sinais isolados. Precisamos avaliar nossas decisões à luz da Palavra, buscar oração e considerar conselhos sábios de pessoas maduras na fé.\n\nQuanto mais conhecemos o caráter de Deus, mais aprendemos a reconhecer aquilo que está de acordo com sua vontade.",
+    "bibleReference": "“Instrui-te-ei e ensinar-te-ei o caminho que deves seguir; guiar-te-ei com os meus olhos.” — Salmo 32:8",
+    "nextStep": "Conheça melhor o que a Bíblia ensina sobre a vontade de Deus e o discernimento espiritual."
+  },
+  {
+    "journeyId": "crescer-com-jesus",
+    "secondChoiceId": "ouvir-deus",
+    "thirdChoiceId": "deus-ou-pensamentos",
+    "question": "Como saber se estou ouvindo Deus ou apenas meus pensamentos?",
+    "title": "Nem todo pensamento ou sentimento deve ser confundido com a voz de Deus.",
+    "message": "Uma das dúvidas que surgem na caminhada cristã é compreender como Deus nos orienta e como distinguir sua direção de nossas próprias emoções, desejos e pensamentos.\n\nA Bíblia nos ensina a examinar todas as coisas e a permanecer atentos à verdade. Por isso, qualquer impressão que tenhamos precisa ser avaliada à luz das Escrituras e do caráter de Deus revelado em Jesus.\n\nNão devemos tomar decisões importantes apenas porque sentimos algo intensamente ou acreditamos ter recebido uma mensagem. Buscar sabedoria, oração e aconselhamento também faz parte do discernimento.\n\nAprender a reconhecer a direção de Deus é um processo de amadurecimento espiritual.",
+    "bibleReference": "“Amados, não creiais a todo espírito, mas provai se os espíritos são de Deus.” — 1 João 4:1",
+    "nextStep": "Descubra como desenvolver discernimento espiritual e conhecer melhor a vontade de Deus."
+  },
+  {
+    "journeyId": "crescer-com-jesus",
+    "secondChoiceId": "ouvir-deus",
+    "thirdChoiceId": "vontade-deus",
+    "question": "Como conhecer a vontade de Deus para minha vida?",
+    "title": "A vontade de Deus começa a ser compreendida quando aprendemos a conhecê-lo.",
+    "message": "Talvez você esteja esperando uma resposta específica sobre o futuro, uma decisão profissional, um relacionamento ou algum outro aspecto importante da sua vida.\n\nÉ natural desejar clareza, mas conhecer a vontade de Deus não significa receber uma resposta extraordinária para cada detalhe do nosso cotidiano.\n\nA Bíblia revela princípios que devem orientar nossa caminhada: amar a Deus, amar o próximo, viver em santidade, praticar a justiça e desenvolver um caráter semelhante ao de Cristo.\n\nAo buscar a Deus em oração, estudar sua Palavra e caminhar com sabedoria, aprendemos a tomar decisões que estejam alinhadas com seus ensinamentos.",
+    "bibleReference": "“E não vos conformeis com este mundo, mas transformai-vos pela renovação do vosso entendimento.” — Romanos 12:2",
+    "nextStep": "Conheça princípios bíblicos para discernir a vontade de Deus e orientar suas decisões."
+  },
+  {
+    "journeyId": "crescer-com-jesus",
+    "secondChoiceId": "fortalecer-fe",
+    "thirdChoiceId": "confiar-dificuldades",
+    "question": "Como confiar em Deus mesmo nas dificuldades?",
+    "title": "A fé também cresce nos dias em que o caminho é difícil.",
+    "message": "É relativamente fácil falar sobre confiança quando tudo está bem. Mas quando surgem perdas, incertezas e situações que fogem do nosso controle, nossa fé pode ser colocada à prova.\n\nConfiar em Deus não significa negar a realidade ou fingir que não estamos sofrendo. Significa continuar reconhecendo sua bondade e fidelidade mesmo quando não compreendemos tudo o que está acontecendo.\n\nA caminhada cristã não elimina todas as dificuldades, mas nos ensina a enfrentá-las com uma esperança que está fundamentada em Deus.\n\nVocê pode levar suas dúvidas e preocupações a Ele e aprender a depender de sua graça a cada dia.",
+    "bibleReference": "“Quando passares pelas águas, estarei contigo.” — Isaías 43:2",
+    "nextStep": "Descubra como encontrar paz em meio às dificuldades e como fortalecer sua confiança no caráter de Deus."
+  },
+  {
+    "journeyId": "crescer-com-jesus",
+    "secondChoiceId": "fortalecer-fe",
+    "thirdChoiceId": "fe-firme",
+    "question": "Como ter uma fé mais firme e constante?",
+    "title": "Uma fé firme é construída ao longo da caminhada.",
+    "message": "Talvez você perceba que sua fé oscila conforme as circunstâncias. Em alguns momentos, sente-se muito próximo de Deus; em outros, enfrenta dúvidas, desânimo ou dificuldade para manter sua vida espiritual.\n\nIsso não significa que sua caminhada terminou ou que você não tenha fé suficiente.\n\nO crescimento espiritual acontece por meio de uma vida de relacionamento com Deus, alimentada pela Palavra, pela oração, pela comunhão com outros cristãos e pela prática dos ensinamentos de Jesus.\n\nA fé amadurece quando aprendemos a confiar em Deus não apenas nos momentos favoráveis, mas também quando precisamos perseverar.",
+    "bibleReference": "“Mas nós não somos daqueles que se retiram para a perdição, mas daqueles que creem para a conservação da alma.” — Hebreus 10:39",
+    "nextStep": "Descubra como desenvolver uma fé mais madura e reconhecer os sinais de crescimento espiritual."
+  },
+  {
+    "journeyId": "crescer-com-jesus",
+    "secondChoiceId": "fortalecer-fe",
+    "thirdChoiceId": "crescimento-espiritual",
+    "question": "Como perceber se estou crescendo espiritualmente?",
+    "title": "O crescimento espiritual aparece também na maneira como vivemos.",
+    "message": "Às vezes, podemos imaginar que crescer espiritualmente significa conhecer cada vez mais passagens bíblicas, participar de muitas atividades na igreja ou nunca enfrentar dúvidas.\n\nMas o amadurecimento cristão também aparece em nosso caráter e em nossas atitudes.\n\nEstamos aprendendo a amar mais? Temos desenvolvido paciência, domínio próprio e humildade? Estamos tratando as pessoas com mais misericórdia? Temos buscado obedecer a Jesus mesmo quando isso exige mudanças?\n\nO crescimento não acontece de uma vez. É um processo no qual Deus continua trabalhando em nós.",
+    "bibleReference": "“Antes, crescei na graça e conhecimento de nosso Senhor e Salvador Jesus Cristo.” — 2 Pedro 3:18",
+    "nextStep": "Conheça alguns sinais de crescimento na fé e descubra como continuar amadurecendo espiritualmente."
+  },
+  {
+    "journeyId": "crescer-com-jesus",
+    "secondChoiceId": "perto-jesus",
+    "thirdChoiceId": "seguir-ensinamentos",
+    "question": "Quero aprender a seguir os ensinamentos de Jesus.",
+    "title": "Seguir Jesus é permitir que suas palavras orientem suas escolhas.",
+    "message": "Conhecer os ensinamentos de Jesus é importante, mas o convite dele vai além de aprender conceitos. Jesus nos chama a viver de maneira diferente.\n\nEle ensinou sobre amar até mesmo aqueles que nos fazem mal, perdoar, servir, agir com humildade e colocar Deus em primeiro lugar.\n\nEsses ensinamentos desafiam nossa maneira natural de pensar e agir. Por isso, segui-lo envolve permitir que sua Palavra transforme nossas atitudes e relacionamentos.\n\nVocê não precisa fazer tudo perfeitamente de uma vez. O importante é continuar aprendendo e obedecendo a Jesus.",
+    "bibleReference": "“Se me amardes, guardareis os meus mandamentos.” — João 14:15",
+    "nextStep": "Conheça os ensinamentos de Jesus e descubra como colocá-los em prática no seu cotidiano."
+  },
+  {
+    "journeyId": "crescer-com-jesus",
+    "secondChoiceId": "perto-jesus",
+    "thirdChoiceId": "carater-cristo",
+    "question": "Quero que minhas atitudes reflitam mais o caráter de Cristo.",
+    "title": "Quanto mais conhecemos Jesus, mais aprendemos a refletir seu caráter.",
+    "message": "Talvez você deseje que suas palavras, reações e atitudes demonstrem cada vez mais o amor de Cristo.\n\nIsso envolve olhar para Jesus e aprender com sua maneira de tratar as pessoas, sua humildade, sua compaixão, sua obediência ao Pai e sua disposição para servir.\n\nA transformação do caráter não acontece apenas por esforço humano. A Bíblia ensina que o Espírito Santo produz fruto na vida daqueles que caminham com Deus.\n\nNão se trata de aparentar perfeição, mas de permitir que Deus continue transformando nosso interior.",
+    "bibleReference": "“Mas o fruto do Espírito é: amor, gozo, paz, longanimidade, benignidade, bondade, fé, mansidão, temperança.” — Gálatas 5:22-23",
+    "nextStep": "Conheça melhor o caráter de Deus e descubra como desenvolver uma vida que reflita cada vez mais Jesus."
+  },
+  {
+    "journeyId": "crescer-com-jesus",
+    "secondChoiceId": "perto-jesus",
+    "thirdChoiceId": "relacionamento-jesus",
+    "question": "Quero compreender melhor como ter um relacionamento com Jesus.",
+    "title": "Jesus deseja ser mais do que alguém que você conhece de ouvir falar.",
+    "message": "Talvez você já conheça histórias bíblicas, participe de uma igreja e saiba bastante sobre a fé cristã. Mesmo assim, pode sentir o desejo de aprofundar seu relacionamento com Jesus.\n\nConhecer Jesus de verdade envolve mais do que saber informações sobre sua vida. Significa confiar nele, aprender com seus ensinamentos, conversar com Deus em oração e permitir que sua presença transforme nossa maneira de viver.\n\nUm relacionamento cresce quando existe proximidade, confiança e dedicação. Por isso, continue buscando conhecê-lo por meio da Palavra e vivendo aquilo que Ele ensinou.",
+    "bibleReference": "“Estai em mim, e eu em vós.” — João 15:4",
+    "nextStep": "Descubra quem é Jesus, aprofunde seu relacionamento com Ele e aprenda a viver como seu discípulo."
+  },
+  {
+    "journeyId": "preciso-de-algo",
+    "secondChoiceId": "sentido-vida",
+    "thirdChoiceId": "por-que-criou",
+    "question": "Por que Deus me criou?",
+    "title": "Sua vida não é um acidente.",
+    "message": "Você já parou para pensar por que existe? Qual é o sentido da sua vida e se há um propósito maior por trás da sua história?\n\nA Bíblia ensina que Deus é o Criador de todas as coisas e que a humanidade foi criada à sua imagem e semelhança. Isso significa que nossa existência tem valor e que fomos criados para viver em relacionamento com Ele.\n\nSeu propósito não se resume ao que você conquista, ao seu trabalho ou àquilo que as pessoas esperam de você. Existe uma dimensão muito mais profunda: conhecer a Deus e viver de acordo com aquilo para o qual fomos criados.",
+    "bibleReference": "“Todas as coisas foram criadas por ele e para ele.” — Colossenses 1:16",
+    "nextStep": "Descubra quem é Deus e como Jesus pode revelar o propósito de uma vida com Ele."
+  },
+  {
+    "journeyId": "preciso-de-algo",
+    "secondChoiceId": "sentido-vida",
+    "thirdChoiceId": "deus-deseja",
+    "question": "Quem é Deus e o que Ele deseja para mim?",
+    "title": "Deus deseja que você o conheça de verdade.",
+    "message": "Talvez você tenha muitas perguntas sobre Deus. Quem Ele é? Como podemos conhecê-lo? Será que existe algo que Ele deseja para nossa vida?\n\nA Bíblia apresenta Deus como Criador, Pai, justo e amoroso. Ele não deseja apenas ser conhecido como uma ideia ou uma força distante, mas convida as pessoas a desenvolverem um relacionamento com Ele.\n\nPor meio de Jesus, podemos conhecer melhor o coração de Deus e compreender o caminho que Ele nos oferece: uma vida de fé, amor, perdão e comunhão com Ele.",
+    "bibleReference": "“E a vida eterna é esta: que te conheçam, a ti só, por único Deus verdadeiro, e a Jesus Cristo, a quem enviaste.” — João 17:3",
+    "nextStep": "Conheça quem é Jesus e descubra como Ele nos aproxima de Deus."
+  },
+  {
+    "journeyId": "preciso-de-algo",
+    "secondChoiceId": "sentido-vida",
+    "thirdChoiceId": "jesus-sentido",
+    "question": "Como Jesus pode dar um novo sentido à minha vida?",
+    "title": "Talvez você esteja procurando algo que vai além das conquistas.",
+    "message": "Podemos alcançar objetivos, conquistar coisas, construir relacionamentos e ainda sentir que falta algo. Isso acontece porque o sentido da vida não está apenas naquilo que temos ou realizamos.\n\nJesus nos convida a uma vida que começa no relacionamento com Deus. Ele nos ensina a viver com propósito, amar as pessoas, servir, perdoar e descobrir o valor de uma existência fundamentada nele.\n\nSeguir Jesus não significa que todos os dias serão fáceis, mas que nossa vida passa a ter uma direção que vai além das circunstâncias.",
+    "bibleReference": "“Eu sou o caminho, e a verdade, e a vida.” — João 14:6",
+    "nextStep": "Descubra o que significa seguir Jesus e como viver uma vida com propósito nele."
+  },
+  {
+    "journeyId": "preciso-de-algo",
+    "secondChoiceId": "paz-coracao",
+    "thirdChoiceId": "descanso-mente",
+    "question": "Quero encontrar um descanso para minha mente e meu coração.",
+    "title": "Seu coração também precisa de descanso.",
+    "message": "Talvez sua mente esteja cheia de preocupações, pensamentos e responsabilidades. Pode ser que você esteja cansado de tentar dar conta de tudo e só queira encontrar um pouco de tranquilidade.\n\nJesus fez um convite especial às pessoas cansadas e sobrecarregadas: aproximarem-se dele e encontrarem descanso.\n\nEsse descanso não significa que todos os problemas desaparecerão imediatamente. Significa que podemos encontrar acolhimento em Deus e aprender a não carregar tudo sozinhos.\n\nVocê merece cuidado, apoio e momentos de descanso. Não precisa enfrentar tudo sem ajuda.",
+    "bibleReference": "“Vinde a mim, todos os que estais cansados e oprimidos, e eu vos aliviarei.” — Mateus 11:28",
+    "nextStep": "Descubra como encontrar paz em meio à ansiedade e às preocupações."
+  },
+  {
+    "journeyId": "preciso-de-algo",
+    "secondChoiceId": "paz-coracao",
+    "thirdChoiceId": "alguem-compreenda",
+    "question": "Quero encontrar alguém que compreenda o que estou vivendo.",
+    "title": "Você merece ser ouvido e compreendido.",
+    "message": "Existem momentos em que parece difícil encontrar alguém que realmente compreenda o que estamos vivendo. Às vezes, até tentamos explicar, mas sentimos que nossas palavras não conseguem transmitir tudo o que está acontecendo dentro de nós.\n\nA Bíblia nos apresenta um Deus que conhece profundamente nosso coração. Em Jesus, vemos alguém que se aproximava das pessoas, ouvia suas histórias e demonstrava compaixão.\n\nVocê não precisa esconder seus sentimentos ou fingir que está tudo bem para se aproximar de Deus.\n\nTambém é importante permitir-se receber o cuidado de pessoas de confiança. Você não precisa atravessar seus momentos difíceis sozinho.",
+    "bibleReference": "“Lançando sobre ele toda a vossa ansiedade, porque ele tem cuidado de vós.” — 1 Pedro 5:7",
+    "nextStep": "Descubra como desenvolver um relacionamento com Deus e como encontrar acolhimento na comunhão com outras pessoas."
+  },
+  {
+    "journeyId": "preciso-de-algo",
+    "secondChoiceId": "paz-coracao",
+    "thirdChoiceId": "paz-circunstancias",
+    "question": "Quero encontrar uma paz que não dependa das circunstâncias.",
+    "title": "Existe uma paz que vai além do que acontece ao seu redor.",
+    "message": "É natural desejar uma vida sem problemas, conflitos ou preocupações. Mas sabemos que nem sempre conseguimos controlar as circunstâncias.\n\nJesus falou sobre uma paz diferente daquela que o mundo oferece. Uma paz que não depende de termos tudo resolvido, mas que nasce de um relacionamento com Deus.\n\nIsso não significa ignorar as dificuldades ou deixar de buscar soluções. Significa encontrar em Deus uma segurança que nos sustenta mesmo quando as coisas não acontecem como gostaríamos.",
+    "bibleReference": "“Deixo-vos a paz, a minha paz vos dou; não vo-la dou como o mundo a dá.” — João 14:27",
+    "nextStep": "Conheça melhor o caráter de Deus e descubra como desenvolver confiança nele mesmo em meio às dificuldades."
+  },
+  {
+    "journeyId": "preciso-de-algo",
+    "secondChoiceId": "esperanca-mudanca",
+    "thirdChoiceId": "historia-diferente",
+    "question": "Quero ter esperança de que minha história pode ser diferente.",
+    "title": "Seu passado não precisa determinar todo o seu futuro.",
+    "message": "Talvez você esteja vivendo uma fase em que parece difícil imaginar mudanças. Pode ser que existam erros, decepções ou experiências que fizeram você perder a esperança.\n\nMas a mensagem de Jesus é uma mensagem de graça e transformação. Ele oferece perdão, reconciliação com Deus e a possibilidade de começar uma nova caminhada.\n\nIsso não significa apagar tudo o que aconteceu ou que as mudanças serão instantâneas. Significa que sua história pode continuar e que existe esperança em Cristo.",
+    "bibleReference": "“Assim que, se alguém está em Cristo, nova criatura é: as coisas velhas já passaram; eis que tudo se fez novo.” — 2 Coríntios 5:17",
+    "nextStep": "Descubra o que é o Evangelho e como Jesus oferece uma nova vida."
+  },
+  {
+    "journeyId": "preciso-de-algo",
+    "secondChoiceId": "esperanca-mudanca",
+    "thirdChoiceId": "nao-sozinho-dificuldades",
+    "question": "Quero ter a certeza de que não estou sozinho nas dificuldades.",
+    "title": "Você não precisa enfrentar tudo sozinho.",
+    "message": "Talvez existam situações que você esteja enfrentando em silêncio. Pode ser difícil pedir ajuda ou compartilhar com alguém aquilo que está acontecendo.\n\nA Bíblia nos apresenta um Deus que promete estar com seu povo e que nos convida a confiar em sua presença.\n\nMas Deus também nos criou para viver em comunhão. Por isso, encontrar pessoas que possam caminhar conosco, ouvir nossa história e oferecer apoio é muito importante.\n\nVocê não precisa carregar tudo sozinho. Existe espaço para sua história, suas perguntas e seus sentimentos.",
+    "bibleReference": "“Não te deixarei, nem te desampararei.” — Hebreus 13:5",
+    "nextStep": "Descubra como conversar com Deus e como encontrar apoio na caminhada cristã."
+  },
+  {
+    "journeyId": "preciso-de-algo",
+    "secondChoiceId": "esperanca-mudanca",
+    "thirdChoiceId": "esperanca-em-jesus",
+    "question": "Quero conhecer a esperança que existe em Jesus.",
+    "title": "A esperança que você procura pode começar com Jesus.",
+    "message": "Talvez você esteja procurando algo em que acreditar, uma razão para continuar ou uma esperança que não desapareça diante das dificuldades.\n\nO Evangelho apresenta Jesus como aquele que veio ao mundo para nos reconciliar com Deus. Ele morreu pelos nossos pecados e ressuscitou, oferecendo perdão e a promessa de vida eterna.\n\nA esperança cristã não é apenas acreditar que amanhã será melhor. É confiar naquilo que Jesus fez e na vida que Ele oferece.\n\nVocê pode começar conhecendo essa mensagem e descobrindo por que tantas pessoas encontraram em Jesus uma nova perspectiva para viver.",
+    "bibleReference": "“Cristo em vós, esperança da glória.” — Colossenses 1:27",
+    "nextStep": "Conheça o Evangelho e descubra quem é Jesus e o que sua ressurreição significa."
+  },
+  {
+    "journeyId": "preciso-de-algo",
+    "secondChoiceId": "amor-nao-sozinho",
+    "thirdChoiceId": "deus-me-ama",
+    "question": "Será que Deus realmente me ama?",
+    "title": "O amor de Deus não depende de você ser perfeito.",
+    "message": "Talvez você tenha dúvidas sobre o amor de Deus. Pode ser que suas experiências tenham feito você questionar se alguém realmente se importa com você ou se Deus poderia amar alguém com tantas falhas.\n\nA Bíblia revela um amor que não é conquistado por méritos humanos. Deus demonstrou seu amor por nós por meio de Jesus, que entregou sua vida para nos reconciliar com Ele.\n\nVocê não precisa esconder seus erros ou fingir ser alguém diferente para conhecer esse amor. Pode se aproximar de Deus com sinceridade e descobrir a graça que Ele oferece.",
+    "bibleReference": "“Nós o amamos a ele porque ele nos amou primeiro.” — 1 João 4:19",
+    "nextStep": "Descubra quem é Deus e como seu caráter revela um amor que podemos conhecer por meio de Jesus."
+  },
+  {
+    "journeyId": "preciso-de-algo",
+    "secondChoiceId": "amor-nao-sozinho",
+    "thirdChoiceId": "deus-conhece",
+    "question": "Será que Deus conhece minha história e se importa comigo?",
+    "title": "Você não é apenas mais uma pessoa para Deus.",
+    "message": "Talvez você se pergunte se Deus conhece sua história, se percebe suas dificuldades e se realmente se importa com aquilo que acontece em sua vida.\n\nA Bíblia revela que Deus conhece cada pessoa profundamente. Ele sabe o que vivemos, conhece nossos pensamentos e nos convida a nos aproximarmos dele.\n\nJesus demonstrou esse cuidado ao encontrar pessoas de diferentes histórias, acolher quem era rejeitado e oferecer esperança a quem precisava.\n\nVocê pode falar com Deus sobre aquilo que está vivendo. Sua história não é indiferente a Ele.",
+    "bibleReference": "“Senhor, tu me sondaste e me conheces.” — Salmo 139:1",
+    "nextStep": "Conheça melhor quem é Deus e descubra como desenvolver um relacionamento com Ele por meio da oração."
+  },
+  {
+    "journeyId": "preciso-de-algo",
+    "secondChoiceId": "amor-nao-sozinho",
+    "thirdChoiceId": "pessoas-acolhem",
+    "question": "Quero encontrar pessoas que me acolham e caminhem comigo.",
+    "title": "Existe um lugar para caminhar junto com outras pessoas.",
+    "message": "Todos nós precisamos de relacionamentos verdadeiros. Pessoas com quem possamos compartilhar alegrias, dificuldades, dúvidas e descobertas.\n\nTalvez você esteja procurando um ambiente onde possa ser acolhido, fazer parte de algo e encontrar pessoas que se importem de verdade.\n\nA igreja foi pensada para ser uma comunidade de fé, comunhão e cuidado mútuo. Não é um lugar formado por pessoas perfeitas, mas por pessoas que precisam de Deus e são chamadas a amar umas às outras.\n\nJesus nos ensinou que o amor deve ser uma marca de seus discípulos.",
+    "bibleReference": "“Nisto todos conhecerão que sois meus discípulos, se vos amardes uns aos outros.” — João 13:35",
+    "nextStep": "Descubra por que fazer parte de uma igreja pode ser importante e como encontrar uma comunidade cristã acolhedora."
+  },
+  {
+    "journeyId": "preciso-de-algo",
+    "secondChoiceId": "conhecer-jesus",
+    "thirdChoiceId": "quem-jesus",
+    "question": "Quero começar descobrindo quem Jesus realmente é.",
+    "title": "Conhecer Jesus pode ser o começo de uma grande descoberta.",
+    "message": "Talvez você tenha ouvido falar de Jesus muitas vezes, mas nunca tenha parado para conhecer sua história de verdade.\n\nQuem Ele era? O que ensinava? Por que tantas pessoas o seguiram? Por que sua vida continua sendo tão importante?\n\nOs Evangelhos apresentam Jesus por meio de seus ensinamentos, milagres, encontros e de sua missão. Neles, encontramos alguém que revelou o amor de Deus e convidou as pessoas a uma nova vida.\n\nVocê não precisa saber tudo para começar. Basta estar disposto a conhecer.",
+    "bibleReference": "“Disse-lhe Jesus: Eu sou o caminho, e a verdade, e a vida.” — João 14:6",
+    "nextStep": "Comece conhecendo a história de Jesus por meio dos Evangelhos."
+  },
+  {
+    "journeyId": "preciso-de-algo",
+    "secondChoiceId": "conhecer-jesus",
+    "thirdChoiceId": "jesus-veio",
+    "question": "Quero entender por que Jesus veio ao mundo.",
+    "title": "A vinda de Jesus revela o quanto Deus deseja se aproximar de nós.",
+    "message": "A história de Jesus começa com uma iniciativa extraordinária de Deus: Ele enviou seu Filho ao mundo para cumprir uma missão de amor e salvação.\n\nJesus veio para revelar o Pai, anunciar o Reino de Deus, buscar os perdidos e entregar sua vida pela humanidade.\n\nSua vinda não foi apenas um acontecimento histórico ou o nascimento de um grande mestre. Foi parte do plano de Deus para reconciliar consigo as pessoas.\n\nConhecer essa missão é compreender melhor a mensagem central da fé cristã.",
+    "bibleReference": "“Porque o Filho do Homem veio buscar e salvar o que se havia perdido.” — Lucas 19:10",
+    "nextStep": "Descubra o que é o Evangelho e compreenda por que Jesus veio ao mundo."
+  },
+  {
+    "journeyId": "preciso-de-algo",
+    "secondChoiceId": "conhecer-jesus",
+    "thirdChoiceId": "significado-seguir",
+    "question": "Quero conhecer o que significa seguir Jesus.",
+    "title": "Seguir Jesus é descobrir uma nova maneira de viver.",
+    "message": "Talvez você já tenha ouvido falar sobre seguir Jesus, mas ainda não saiba exatamente o que isso significa.\n\nSeguir Jesus é confiar nele, aprender com seus ensinamentos e permitir que sua Palavra transforme nossas escolhas e atitudes.\n\nÉ uma caminhada de fé que envolve relacionamento com Deus, amor ao próximo, perdão, obediência e crescimento espiritual.\n\nNão significa nunca cometer erros ou ter todas as respostas. Significa escolher caminhar com Cristo e continuar aprendendo com Ele.",
+    "bibleReference": "“Se alguém quer vir após mim, negue-se a si mesmo, e tome cada dia a sua cruz, e siga-me.” — Lucas 9:23",
+    "nextStep": "Descubra como seguir Jesus no cotidiano e como crescer na fé em comunhão com outros cristãos."
+  },
+  {
+    "journeyId": "preciso-de-algo",
+    "secondChoiceId": "comecar",
+    "thirdChoiceId": "quem-deus",
+    "question": "Quem é Deus?",
+    "title": "Você pode começar sua descoberta conhecendo o Criador.",
+    "message": "Talvez a pergunta pareça simples, mas ela está entre as mais importantes que alguém pode fazer: quem é Deus?\n\nA Bíblia apresenta Deus como o Criador de todas as coisas, eterno, santo, justo e amoroso. Ele não é uma invenção humana ou uma energia impessoal, mas um Deus que se revela e deseja ser conhecido.\n\nPor meio de Jesus, podemos compreender melhor seu caráter e descobrir como Ele nos convida a viver em relacionamento com Ele.\n\nNão tenha medo de fazer perguntas. Conhecer Deus é uma descoberta que pode transformar toda a maneira como enxergamos a vida.",
+    "bibleReference": "“No princípio, criou Deus os céus e a terra.” — Gênesis 1:1",
+    "nextStep": "Conheça quem é Jesus e descubra como Ele revela o caráter de Deus."
+  },
+  {
+    "journeyId": "preciso-de-algo",
+    "secondChoiceId": "comecar",
+    "thirdChoiceId": "quem-jesus",
+    "question": "Quem é Jesus?",
+    "title": "Jesus é a pessoa mais importante que você pode conhecer.",
+    "message": "Jesus não foi apenas um personagem histórico ou alguém que deixou bons ensinamentos. A Bíblia o apresenta como o Filho de Deus, que veio ao mundo para revelar o Pai e oferecer salvação à humanidade.\n\nSua vida, seus ensinamentos, sua morte e sua ressurreição estão no centro da mensagem cristã.\n\nConhecer Jesus é descobrir quem Ele é, por que veio ao mundo e o que significa viver um relacionamento com Ele.\n\nTalvez essa seja uma descoberta nova para você. E tudo bem começar com perguntas.",
+    "bibleReference": "“Tu és o Cristo, o Filho do Deus vivo.” — Mateus 16:16",
+    "nextStep": "Conheça a vida de Jesus e descubra o que sua mensagem significa para você."
+  },
+  {
+    "journeyId": "preciso-de-algo",
+    "secondChoiceId": "comecar",
+    "thirdChoiceId": "evangelho",
+    "question": "O que é o Evangelho?",
+    "title": "Existe uma boa notícia que merece ser conhecida.",
+    "message": "A palavra Evangelho significa boa notícia. Mas que notícia é essa?\n\nA mensagem central do Evangelho é que Deus enviou Jesus Cristo ao mundo para nos reconciliar com Ele. Jesus morreu pelos nossos pecados, foi sepultado e ressuscitou ao terceiro dia.\n\nPor meio dele, podemos receber perdão, uma nova vida e a esperança da vida eterna.\n\nO Evangelho não é simplesmente um conjunto de regras religiosas ou uma tentativa de sermos pessoas melhores. É a notícia daquilo que Deus fez por nós por meio de Jesus.",
+    "bibleReference": "“Cristo morreu por nossos pecados, segundo as Escrituras; e que foi sepultado, e que ressuscitou ao terceiro dia, segundo as Escrituras.” — 1 Coríntios 15:3-4",
+    "nextStep": "Conheça Jesus e descubra o que significa receber a mensagem do Evangelho."
+  },
+  {
+    "journeyId": "preciso-de-algo",
+    "secondChoiceId": "comecar",
+    "thirdChoiceId": "aproximar-deus",
+    "question": "Como posso me aproximar de Deus?",
+    "title": "Você pode dar o primeiro passo em direção a Deus.",
+    "message": "Talvez exista em seu coração o desejo de conhecer Deus, mas você não saiba como começar. Pode ser que tenha dúvidas, não conheça muito sobre a Bíblia ou não saiba exatamente como funciona um relacionamento com Ele.\n\nA boa notícia é que Deus nos convida a nos aproximarmos dele por meio de Jesus.\n\nVocê pode começar conhecendo quem Ele é, lendo a Bíblia, conversando com Deus em oração e descobrindo o que significa confiar em Jesus.\n\nNão é necessário ter uma vida perfeita ou conhecer todas as respostas. A caminhada começa com um coração disposto a conhecê-lo.",
+    "bibleReference": "“Chegai-vos a Deus, e ele se chegará a vós.” — Tiago 4:8",
+    "nextStep": "Comece conhecendo Jesus e descubra como desenvolver um relacionamento com Deus."
+  }
+]

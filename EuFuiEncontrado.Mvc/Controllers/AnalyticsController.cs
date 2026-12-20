@@ -15,7 +15,7 @@ public sealed class AnalyticsController(
     private static readonly HashSet<string> AllowedEventTypes =
     [
         "page_view", "article_view", "question_view", "collection_view",
-        "guide_view", "whatsapp_click", "content_navigation"
+        "guide_view", "whatsapp_click", "content_navigation", "guide_journey_selected", "guide_second_choice", "guide_third_choice", "guide_result"
     ];
 
     [AllowAnonymous]
@@ -66,7 +66,10 @@ public sealed class AnalyticsController(
                 ContentId = contentId,
                 ContentTitle = contentTitle,
                 ReferrerHost = referrerHost,
-                DeviceType = deviceType
+                DeviceType = deviceType,
+                JourneyId = Limit(request.JourneyId, 80),
+                SecondChoiceId = Limit(request.SecondChoiceId, 80),
+                ThirdChoiceId = Limit(request.ThirdChoiceId, 80)
             }, cancellationToken);
 
             return NoContent();

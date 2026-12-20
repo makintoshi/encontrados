@@ -98,8 +98,17 @@ public static class GuideRecommendationCatalog
             [Key("preciso-de-algo", "aproximar-deus")] = R("como-conversar-com-deus", "quem-e-deus", "o-que-significa-aceitar-jesus")
         };
 
-    public static bool TryGet(string journeyId, string thirdChoiceId, out GuideArticleRecommendation recommendation) =>
-        Recommendations.TryGetValue(Key(journeyId, thirdChoiceId), out recommendation!);
+    public static bool TryGet(string journeyId, string secondChoiceId, string thirdChoiceId, out GuideArticleRecommendation recommendation)
+    {
+        // "Quem é Jesus?" aparece em dois caminhos distintos da quinta jornada.
+        if (journeyId == "preciso-de-algo" && secondChoiceId == "comecar" && thirdChoiceId == "quem-jesus")
+        {
+            recommendation = R("quem-e-jesus-de-verdade", "por-que-jesus-veio-ao-mundo", "o-que-e-o-evangelho");
+            return true;
+        }
+
+        return Recommendations.TryGetValue(Key(journeyId, thirdChoiceId), out recommendation!);
+    }
 
     private static string Key(string journeyId, string thirdChoiceId) => $"{journeyId}|{thirdChoiceId}";
     private static GuideArticleRecommendation R(string primary, string related1, string related2) =>

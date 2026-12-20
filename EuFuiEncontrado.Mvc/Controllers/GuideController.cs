@@ -98,7 +98,7 @@ public class GuideController(
 
         try
         {
-            var content = await recommendationService.GetAsync(journeyId, thirdChoiceId, cancellationToken);
+            var content = await recommendationService.GetAsync(journeyId, secondChoiceId, thirdChoiceId, cancellationToken);
             var phone = configuration["Guide:WhatsAppPhone"] ?? WhatsAppPhoneFallback;
             var message = Uri.EscapeDataString(WhatsAppMessage);
 
@@ -108,6 +108,7 @@ public class GuideController(
                 JourneyId = journeyId,
                 SecondChoiceId = secondChoiceId,
                 ThirdChoiceId = thirdChoiceId,
+                PersonalizedResult = GuidePersonalizedResultCatalog.TryGet(journeyId, secondChoiceId, thirdChoiceId, out var personalized) ? personalized : null,
                 PrimaryArticle = content.PrimaryArticle,
                 ComplementaryArticles = content.ComplementaryArticles,
                 WhatsAppUrl = $"https://wa.me/{phone}?text={message}"
@@ -123,6 +124,7 @@ public class GuideController(
                 JourneyId = journeyId,
                 SecondChoiceId = secondChoiceId,
                 ThirdChoiceId = thirdChoiceId,
+                PersonalizedResult = GuidePersonalizedResultCatalog.TryGet(journeyId, secondChoiceId, thirdChoiceId, out var personalized) ? personalized : null,
                 WhatsAppUrl = $"https://wa.me/{phone}?text={Uri.EscapeDataString(WhatsAppMessage)}"
             });
         }

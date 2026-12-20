@@ -10,6 +10,13 @@ public sealed class AnalyticsDashboardViewModel
     public int GuideViews { get; set; }
     public int CollectionViews { get; set; }
     public int WhatsAppClicks { get; set; }
+    public int GuideJourneyStarts { get; set; }
+    public int GuideSecondAnswers { get; set; }
+    public int GuideResults { get; set; }
+    public IReadOnlyList<AnalyticsRankItem> TopGuideJourneys { get; set; } = [];
+    public IReadOnlyList<AnalyticsRankItem> TopGuideNeeds { get; set; } = [];
+    public IReadOnlyList<AnalyticsRankItem> TopGuideThirdChoices { get; set; } = [];
+    public IReadOnlyList<AnalyticsRankItem> TopGuideResults { get; set; } = [];
     public IReadOnlyList<AnalyticsRankItem> TopArticles { get; set; } = [];
     public IReadOnlyList<AnalyticsRankItem> TopQuestions { get; set; } = [];
     public IReadOnlyList<AnalyticsDayItem> DailyViews { get; set; } = [];

@@ -13,6 +13,8 @@ public sealed class GuideViewModel
     public string? SelectedChoiceId { get; set; }
     public string? ValidationMessage { get; set; }
 
+    public GuidePersonalizedResult? PersonalizedResult { get; set; }
+    public string ResultImagePath => GuideResultImageCatalog.GetPath(JourneyId, SecondChoiceId, ThirdChoiceId);
     public Article? PrimaryArticle { get; set; }
     public IReadOnlyList<Article> ComplementaryArticles { get; set; } = [];
 
